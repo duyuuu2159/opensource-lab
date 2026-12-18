@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hashledger"
+version = "1.0.0"
+description = "Create and verify SHA-256 file manifests"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hashledger = "hashledger.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hashledger*"]

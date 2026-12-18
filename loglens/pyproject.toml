@@ -1,0 +1,10 @@
+[project]
+name = "loglens"
+version = "0.1.0"
+description = "Dependency-free JSON Lines log summarizer CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+loglens = "loglens.__main__:main"

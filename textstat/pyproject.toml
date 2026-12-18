@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "textstat-cli"
+version = "0.1.0"
+description = "Unicode-aware text statistics command line tool"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+textstat = "textstat.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["textstat*"]

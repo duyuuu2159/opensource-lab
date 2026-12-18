@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netrange"
+version = "0.1.0"
+description = "Offline IPv4 and IPv6 network calculator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+netrange = "netrange.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["netrange*"]

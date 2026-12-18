@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdlink-audit"
+version = "0.1.0"
+description = "Check Markdown inline links for missing local files"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Text Processing :: Markup :: Markdown",
+  "Environment :: Console",
+]
+
+[project.scripts]
+mdlink-audit = "mdlink_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mdlink_audit*"]

@@ -1,0 +1,12 @@
+[project]
+name = "dirindex"
+version = "0.1.0"
+description = "Create deterministic SHA-256 file manifests"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+dirindex = "dirindex.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

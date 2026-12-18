@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timebox-report"
+version = "0.1.0"
+description = "Report work intervals from CSV logs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+timebox-report = "timebox_report.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["timebox_report*"]

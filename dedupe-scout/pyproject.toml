@@ -1,0 +1,12 @@
+[project]
+name = "dedupe-scout"
+version = "0.1.0"
+description = "Find identical files by SHA-256 without changing them"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+dedupe-scout = "dedupe_scout.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

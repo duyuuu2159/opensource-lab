@@ -1,0 +1,12 @@
+[project]
+name = "rename-plan"
+version = "0.1.0"
+description = "Preview safe batch filename changes without modifying files"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+rename-plan = "rename_plan.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

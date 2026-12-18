@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "release-notes-cli"
+version = "0.1.0"
+description = "Generate deterministic release notes offline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+release-notes = "release_notes.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["release_notes*"]
