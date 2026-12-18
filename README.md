@@ -1,6 +1,6 @@
 # OpenSourceLab
 
-An open-source monorepo of 21 small, independent Python command-line tools. Runtime code uses only the Python standard library. Every project has its own package, README, tests, and MIT license.
+An open-source monorepo of 22 small, independent Python command-line tools. Runtime code uses only the Python standard library. Every project has its own package, README, tests, and MIT license.
 
 | Project | Purpose |
 |---|---|
@@ -13,6 +13,7 @@ An open-source monorepo of 21 small, independent Python command-line tools. Runt
 | `hashledger` | Create and verify SHA-256 manifests. |
 | `json-diff-cli` | Compare JSON structures with JSON Pointer paths. |
 | `json-flatten` | Flatten JSON leaves to JSON Pointer records. |
+| `ini-sanity` | Audit INI sections, options, and syntax. |
 | `loglens` | Summarize JSON Lines logs. |
 | `log-redact` | Mask common credentials and tokens in text. |
 | `mdlink-audit` | Check local Markdown links without network access. |
