@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semver-tool"
+version = "0.1.0"
+description = "Strict SemVer 2.0.0 parsing, comparison, sorting, and bumping"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+semver-tool = "semver_tool.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["semver_tool*"]

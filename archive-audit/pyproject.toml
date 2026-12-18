@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archive-audit"
+version = "0.1.0"
+description = "Read-only ZIP and TAR metadata auditor"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = { text = "MIT" }
+
+[project.scripts]
+archive-audit = "archive_audit.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["archive_audit*"]

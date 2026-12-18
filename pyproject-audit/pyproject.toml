@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyproject-audit"
+version = "0.1.0"
+description = "Statically audit Python project metadata and declared runtime imports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+pyproject-audit = "pyproject_audit.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["pyproject_audit*"]

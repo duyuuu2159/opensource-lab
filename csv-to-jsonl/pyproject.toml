@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-to-jsonl"
+version = "0.1.0"
+description = "Validate CSV files and convert records to JSON Lines"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+csv-to-jsonl = "csv_to_jsonl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["csv_to_jsonl*"]
