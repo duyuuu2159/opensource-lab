@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openapi-ref"
+version = "0.1.0"
+description = "Offline OpenAPI 3.x JSON checker for local references and common operation issues"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+openapi-ref = "openapi_ref.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["openapi_ref*"]

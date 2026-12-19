@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srt-sanity"
+version = "0.1.0"
+description = "Offline structural checks for SubRip subtitle files"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+srt-sanity = "srt_sanity.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["srt_sanity*"]

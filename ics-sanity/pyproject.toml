@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ics-sanity"
+version = "0.1.0"
+description = "Offline structural checks for iCalendar (RFC 5545) documents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+ics-sanity = "ics_sanity.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["ics_sanity*"]
