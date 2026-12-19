@@ -1,5 +1,7 @@
 # hashledger
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Create and verify deterministic SHA-256 manifests for regular files. Scanning skips `.git`, symlinks, and Windows junctions; verification rejects path traversal and links. Files are read only, except for the selected manifest output.
 
 ## Run

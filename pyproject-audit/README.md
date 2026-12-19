@@ -1,5 +1,7 @@
 # pyproject-audit
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 `pyproject-audit` statically checks Python project metadata and imports. It reads `pyproject.toml` with Python 3.11+'s standard-library `tomllib`, does not import or execute the audited package, and emits deterministic JSON containing issue codes and field identifiers rather than metadata values.
 
 ## Run

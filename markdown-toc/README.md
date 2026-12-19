@@ -1,5 +1,7 @@
 # markdown-toc
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Generate a deterministic GitHub-style table of contents from Markdown ATX headings. Fenced code blocks are ignored; Unicode headings and repeated slugs are supported.
 
 ## Run

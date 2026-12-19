@@ -1,5 +1,7 @@
 # netrange
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Offline IPv4/IPv6 CIDR calculator built on Python's `ipaddress` module. It makes no network requests and never enumerates the address space.
 
 ## Run

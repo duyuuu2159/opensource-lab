@@ -1,5 +1,7 @@
 # json-flatten
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Flatten JSON documents into deterministic JSON Lines records using [JSON Pointer](https://www.rfc-editor.org/rfc/rfc6901). Each line contains a `path` and `value`.
 
 ## Run

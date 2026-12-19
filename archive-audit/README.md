@@ -1,5 +1,7 @@
 # archive-audit
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Read-only ZIP, TAR, and TAR.GZ metadata auditor. It lists member paths, types, uncompressed size, compressed size when the format exposes it, and a compression ratio. It never extracts or executes archive members.
 
 ## Run

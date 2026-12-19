@@ -1,5 +1,7 @@
 # openapi-ref
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 An offline, dependency-free checker for OpenAPI 3.x **JSON** documents (YAML is intentionally outside this tool's scope). It scans all `$ref` strings in the document and reports local reference failures plus common structural and operation problems. It never makes network requests and never modifies input files.
 
 ## Usage

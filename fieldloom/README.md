@@ -1,5 +1,7 @@
 # Fieldloom
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 **Fieldloom** is a deterministic, offline generative-art toolkit. A small JSON recipe combines a mathematical field, a color ramp, and an optional vector flow; the same recipe can produce an RGB PNG, a standalone SVG streamline poster, or both.
 
 - Python 3.10+; runtime uses only the Python standard library.
@@ -23,7 +25,7 @@ All previews are derived artifacts. The JSON recipe is the source of truth; rend
 
 ## Quick start
 
-Run from the repository root without installing anything:
+Run from the Fieldloom project root (`OpenSourceLab/fieldloom`) without installing anything:
 
 ```sh
 python -B -m fieldloom list
@@ -32,7 +34,7 @@ python -B -m fieldloom validate my-art.json
 python -B -m fieldloom render my-art.json --output out
 ```
 
-The CLI has three subcommands:
+The CLI has four subcommands:
 
 - `list` prints available scalar/vector fields, palettes, templates, and modes as JSON.
 - `init OUTPUT_JSON [--template NAME] [--force]` writes a formatted starter recipe. Existing files are kept unless `--force` is supplied.
@@ -41,12 +43,12 @@ The CLI has three subcommands:
 
 Render overrides include `--scale FLOAT`, `--width N`, `--height N`, `--palette NAME`, `--png-level 0..9`, and `--seed N`. Width and height override the scaled recipe dimensions when provided. All render outputs are prepared before writing so invalid recipes/options do not leave partial image files.
 
-Install an editable command-line entry point if desired:
+To install an editable command-line entry point, run these commands from the same Fieldloom project root:
 
 ```sh
-python -m pip install -e ./fieldloom
+python -m pip install -e .
 fieldloom list
-fieldloom render fieldloom/examples/aurora-ripples.json --output out
+fieldloom render examples/aurora-ripples.json --output out
 ```
 
 ## Recipe model

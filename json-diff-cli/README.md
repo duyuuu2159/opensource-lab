@@ -1,5 +1,7 @@
 # json-diff-cli
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Compare JSON values recursively and emit deterministic JSON Pointer paths. Input files are never modified.
 
 ## Run

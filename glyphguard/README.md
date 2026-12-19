@@ -1,5 +1,7 @@
 # glyphguard
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 An offline, heuristic screen for visually confusable and invisible characters in text, URLs, and domain names. It makes no DNS lookups or HTTP requests and never executes input.
 
 ## Install and run

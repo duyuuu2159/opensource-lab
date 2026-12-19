@@ -1,5 +1,7 @@
 # csv-sanity
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A small, read-only CSV structure checker. It uses Python's standard library and emits a JSON report; it does not rewrite the input file.
 
 ## Requirements

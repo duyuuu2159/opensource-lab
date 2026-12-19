@@ -1,5 +1,7 @@
 # release-notes
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Generate deterministic release notes from plain Conventional Commit subjects or a JSON array of `subject`/optional `hash` objects. The program does not run Git, execute input, or use the network.
 
 ## Run

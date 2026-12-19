@@ -1,5 +1,7 @@
 # html-sanity
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Offline static checks for HTML documents using Python's `html.parser`. The tool never executes scripts, fetches links, or modifies input files. It uses only the Python standard library (Python 3.10+).
 
 ## Usage

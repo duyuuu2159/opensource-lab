@@ -1,5 +1,7 @@
 # env-audit
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 `env_audit` compares the keys in an actual `.env` file with `.env.example`. It reports missing, extra, and repeated keys, invalid keys, and non-empty lines without `=`. It accepts an `export ` prefix and ignores blank lines and lines whose first non-whitespace character is `#`. Input is UTF-8; a UTF-8 BOM is accepted.
 
 Values are never included in reports, terminal output, or JSON. JSON contains key names and line numbers only. A key uses shell-style identifier syntax: ASCII letter or underscore first, then ASCII letters, digits, or underscores. This is a line-oriented key audit, not a dotenv evaluator: it does **not** perform variable expansion, quote interpretation, escapes, or inline-comment parsing.

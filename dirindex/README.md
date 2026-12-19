@@ -1,5 +1,7 @@
 # dirindex
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Create a deterministic JSON manifest containing each regular file's relative path, byte size, and SHA-256 digest. It skips `.git`, `__pycache__`, and symlinks.
 
 ## Run

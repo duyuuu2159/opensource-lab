@@ -1,5 +1,7 @@
 # mdlink-audit
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A small Python CLI that checks Markdown inline links for missing local files.
 It uses only the Python standard library at runtime and makes no network requests.
 

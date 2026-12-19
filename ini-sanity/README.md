@@ -1,5 +1,7 @@
 # ini-sanity
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 `ini-sanity` is a Python 3.10+ standard-library command-line auditor for INI files. It parses UTF-8 input (including a UTF-8 BOM), reports the parsed sections and options as stable JSON, and identifies duplicate sections, duplicate options, empty sections, and no-value options.
 
 ## Run

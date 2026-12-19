@@ -1,5 +1,7 @@
 # textstat
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Count Unicode text properties without modifying input. Files use UTF-8 with optional BOM; `-` reads standard input.
 
 ## Run

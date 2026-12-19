@@ -1,5 +1,7 @@
 # eml-audit
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 An offline, privacy-conscious metadata audit for UTF-8 RFC 5322 `.eml` messages. Runtime code uses only the Python standard library (Python 3.10+). It never executes HTML or scripts, sends no network traffic, never extracts or decodes attachment payload content for output, and never modifies input files.
 
 ## Usage

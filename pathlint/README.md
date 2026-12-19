@@ -1,16 +1,18 @@
 # pathlint
 
-`pathlint` 是一个零依赖、只用 Python 标准库的相对路径可移植性检查器。它递归检查目录内的文件名与目录名，只读取目录项和文件元数据，不改名、不删除、不创建、不改写任何被扫描内容，也不提交 Git。
+[English](README.md) | [简体中文](README.zh-CN.md)
 
-## 需求与环境
+`pathlint` is a zero-dependency relative-path portability checker that uses only the Python standard library. It recursively checks file and directory names, reading directory entries and file metadata only. It does not rename, delete, create, or rewrite scanned content, and it does not commit to Git.
 
-- Python 3.9 及以上。
-- 运行时零依赖；测试仅用 `unittest`。
-- 支持 Windows、Linux 与 macOS。
+## Requirements and environment
 
-## 使用
+- Python 3.9 or newer.
+- Zero runtime dependencies; tests use only `unittest`.
+- Supports Windows, Linux, and macOS.
 
-在项目根目录（即含有 `pyproject.toml` 和 `pathlint/` 包的目录）运行：
+## Usage
+
+Run from the project root (the directory containing `pyproject.toml` and the `pathlint/` package):
 
 ```sh
 python -m pathlint .
@@ -19,28 +21,28 @@ python -m pathlint path/to/tree --max-depth 2
 python -m pathlint --max-depth 0 path/to/tree
 ```
 
-也可以把项目装入自己的虚拟环境后使用 `pathlint` 控制台脚本或 `python -m pathlint`：
+You can also install the project into your own virtual environment, then use the `pathlint` console script or `python -m pathlint`:
 
 ```sh
 python -m pip install .
 ```
 
-参数：
+Arguments:
 
-- `directory`：要扫描的目录，默认为当前目录 `.`。
-- `--max-depth N`：可选，非负十进制整数，默认不限深度。根目录深度为 0，根目录的直接子项深度为 1。只检查深度不超过 N 的项，深度达到 N 的目录不再打开。`N=0` 不扫描任何项，`scanned_dirs` 与 `scanned_entries` 均为 0。
+- `directory`: directory to scan; defaults to the current directory, `.`.
+- `--max-depth N`: optional non-negative decimal integer; depth is unlimited by default. The root has depth 0 and its direct children have depth 1. Only entries at a depth no greater than N are checked; directories at depth N are not opened. With `N=0`, no entries are scanned and both `scanned_dirs` and `scanned_entries` are 0.
 
-## 退出码
+## Exit codes
 
-| 退出码 | 含义 |
+| Exit code | Meaning |
 | --- | --- |
-| `0` | 扫描完成且没有任何发现。 |
-| `1` | 扫描完成且至少有一条发现。 |
-| `2` | 参数错误、扫描根不可访问、扫描根不是目录或目录/条目元数据读取失败；错误写入 stderr，stdout 不输出 JSON。 |
+| `0` | Scan completed with no findings. |
+| `1` | Scan completed with at least one finding. |
+| `2` | Invalid arguments, inaccessible scan root, scan root is not a directory, or failure to read directory/entry metadata; the error is written to stderr and no JSON is written to stdout. |
 
-## JSON 输出
+## JSON output
 
-stdout 输出一个带缩进的 JSON 对象，字段顺序固定，末尾有换行；非 ASCII 名称用 `\uXXXX` 转义，在任何终端编码下都保持字节稳定。发现按 `(path, code, component, detail)` 排序，同一目录扫描的输出不依赖文件系统返回顺序。
+stdout contains an indented JSON object with a fixed field order and a trailing newline. Non-ASCII names are escaped as `\uXXXX`, keeping output bytes stable across terminal encodings. Findings are sorted by `(path, code, component, detail)`, so the output for a directory scan does not depend on the order returned by the file system.
 
 ```json
 {
@@ -74,36 +76,36 @@ stdout 输出一个带缩进的 JSON 对象，字段顺序固定，末尾有换�
 }
 ```
 
-- `scanned_dirs`：实际打开并枚举的目录数，包含扫描根（只要打开过）。因 `--max-depth` 未打开的目录不计入。
-- `scanned_entries`：在这些目录中实际枚举到的所有直接目录项数量，文件和目录都计，符号链接计为一项。只枚举而不深入。
-- `findings`：每条包含 `code`、`path`、`component`、`detail`。
-  - `path`：相对扫描根的路径，统一用 `/` 分隔；指向有问题的那个组件，包括该组件本身，不包含其子项。
-  - `component`：出问题的单个路径组件（原始拼写）。空组件对应的值固定为空字符串 `""`。
-  - `detail`：面向人的英文说明，包含命中的设备名、字符码点、长度或与之冲突的名称。
-- `summary.total`：发现条数，等于 `findings` 长度。
-- `summary.by_code`：固定包含六个 code 的计数，没有命中的记为 0；各计数之和等于 `total`。
+- `scanned_dirs`: number of directories actually opened and enumerated, including the scan root if it was opened. Directories not opened because of `--max-depth` are not counted.
+- `scanned_entries`: number of direct entries actually enumerated in those directories; files and directories count, and a symlink counts as one entry. Entries are enumerated but not followed.
+- `findings`: each item contains `code`, `path`, `component`, and `detail`.
+  - `path`: path relative to the scan root, always using `/`; identifies the component with the issue, including that component but not its children.
+  - `component`: the individual path component with the issue, in its original spelling. An empty component is represented by the fixed empty string `""`.
+  - `detail`: human-readable English description containing the matched device name, character code point, length, or conflicting name.
+- `summary.total`: number of findings, equal to the length of `findings`.
+- `summary.by_code`: counts for six fixed codes; unmatched codes have a count of 0. The sum of the counts equals `total`.
 
-## 规则与 code
+## Rules and codes
 
-`lint_relative_path(relative_path)` 是纯函数：不读写文件系统，不做 Unicode 规范化，只按 `/` 或 `\` 切分原始字符串并逐组件检查。返回值是 `Finding` 列表，`path` 始终为原始输入。扫描器和纯函数使用同一套组件规则。
+`lint_relative_path(relative_path)` is a pure function: it does not access the file system or normalize Unicode. It splits the original string on `/` or `\` and checks each component. It returns a list of `Finding` objects, and `path` always retains the original input. The scanner and pure function use the same component rules.
 
-| code | 命中条件 |
+| code | Condition |
 | --- | --- |
-| `reserved_device_name` | 组件的第一个名称段（忽略尾部空格和点之后，第一个 `.` 之前）不分大小写等于 `CON`、`PRN`、`AUX`、`NUL`、`COM1` 到 `COM9`、`LPT1` 到 `LPT9`。`con.txt`、`NUL.tar.gz`、`aux   ` 等均命中。`COM0`、`COM10`、`console.txt` 等不命中。 |
-| `invalid_character` | 组件含 `< > : " | ? *` 中任意字符，或含 Unicode 类别为 `Cc` 的控制字符（含 NUL、TAB、LF、CR、DEL、C1 控制字符）。每个组件合并为一条发现，`detail` 列出命中的字符或 `U+XXXX` 码点。 |
-| `trailing_space_or_dot` | 组件以空格或 `.` 结尾。每个组件合并为一条发现。 |
-| `empty_component` | 以 `/` 或 `\` 作为分隔符切开后出现空段：空字符串、开头分隔符、结尾分隔符、连续分隔符。每个多余的空段各一条，`detail` 给出从 1 开始的位置，`component` 为 `""`。 |
-| `component_too_long` | 单组件超过 255 个 Unicode 字符，或 UTF-8 编码超过 255 字节。超过任一上限即命中；`detail` 给出实际字符数和字节数。例如 86 个汉字是 86 字符、258 字节，命中；64 个 emoji 是 64 字符、256 字节，命中。 |
-| `case_collision` | 同一目录中两个或更多不同拼写的名字经 Unicode `casefold()` 后相同。冲突组内每个名字各一条发现，`detail` 列出同组其它拼写。三名字冲突产生三条发现，只比较同一父目录中的名字。 |
+| `reserved_device_name` | The first name segment of a component (after ignoring trailing spaces and periods, and taking the part before the first `.`) matches `CON`, `PRN`, `AUX`, `NUL`, `COM1` through `COM9`, or `LPT1` through `LPT9`, case-insensitively. `con.txt`, `NUL.tar.gz`, and `aux   ` are matches. `COM0`, `COM10`, and `console.txt` are not. |
+| `invalid_character` | The component contains any of `< > : " | ? *` or a Unicode `Cc` control character (including NUL, TAB, LF, CR, DEL, and C1 controls). One finding is produced per component; `detail` lists the matched characters or their `U+XXXX` code points. |
+| `trailing_space_or_dot` | The component ends in a space or `.`. One finding is produced per component. |
+| `empty_component` | Splitting on `/` or `\` produces an empty segment: an empty string, a leading separator, a trailing separator, or consecutive separators. Each extra empty segment produces one finding. `detail` gives its 1-based position and `component` is `""`. |
+| `component_too_long` | A component exceeds 255 Unicode characters or 255 UTF-8 bytes. Exceeding either limit triggers a finding; `detail` gives the actual character and byte counts. For example, 86 CJK characters are 86 characters and 258 bytes, so they trigger a finding; 64 emoji are 64 characters and 256 bytes, so they also trigger a finding. |
+| `case_collision` | Two or more differently spelled names in the same directory have the same Unicode `casefold()` result. Each name in the collision group gets a finding, and `detail` lists the other spellings in that group. Three colliding names produce three findings. Only names with the same parent directory are compared. |
 
-同一组件可同时产生多条不同 code 的发现；同类规则不会重复计数。`find_case_collisions(names, directory="")` 是用于比较同目录名称的纯函数。
+One component can produce findings with multiple different codes; a rule of the same kind is not counted more than once. `find_case_collisions(names, directory="")` is a pure function for comparing names in the same directory.
 
-### 扫描边界
+### Scan boundaries
 
-- 不跟随任何符号链接（symlink）或 Windows 目录联接（junction）。它们本身作为一个目录项计入 `scanned_entries`，其名称照常检查；即使名字有发现，也不会打开链接目标。
-- 扫描根本身如果是符号链接或 junction，直接报错并以退出码 2 结束。
-- 文件通过 `lstat` 类接口识别类型，不解引用符号链接；不打开普通文件内容。读取目录或条目元数据失败时整体报错，退出码 2，不输出部分 JSON。
-- 只读保证：库函数 `scan()` 只调用 `os.stat(..., follow_symlinks=False)`、`os.scandir()`、`os.path.isjunction()` 和目录项的只读方法。
+- No symlink or Windows directory junction is followed. A link itself counts as one directory entry and its name is checked as usual; even if its name has a finding, its target is not opened.
+- If the scan root itself is a symlink or junction, the program reports an error and exits with status 2.
+- Entry types are identified using `lstat`-style interfaces without dereferencing symlinks; ordinary file contents are not opened. A failure to read a directory or entry's metadata aborts the scan with exit status 2 and no partial JSON output.
+- Read-only guarantee: the library function `scan()` calls only `os.stat(..., follow_symlinks=False)`, `os.scandir()`, `os.path.isjunction()`, and read-only directory-entry methods.
 
 ## Python API
 
@@ -112,31 +114,31 @@ from pathlint import lint_relative_path, scan
 
 findings = lint_relative_path("docs/CON.txt/bad?.txt")
 report = scan("some/directory", max_depth=2)
-payload = report.to_dict()       # 与 CLI 相同的 JSON 结构
+payload = report.to_dict()       # Same JSON structure as the CLI
 print(report.summary())          # {"total": ..., "by_code": {...}}
 ```
 
-- `lint_relative_path(relative_path: str) -> list[Finding]`。
-- `find_case_collisions(names, directory="") -> list[Finding]`。
-- `scan(root=".", max_depth=None) -> ScanReport`。`max_depth` 为 `None` 或非负整数；不合法抛 `ValueError`，根不可用或读取失败抛 `ScanError`。
-- `Finding`、`ScanReport` 为不可变数据类，`to_dict()` 返回稳定字段顺序的字典。
+- `lint_relative_path(relative_path: str) -> list[Finding]`.
+- `find_case_collisions(names, directory="") -> list[Finding]`.
+- `scan(root=".", max_depth=None) -> ScanReport`. `max_depth` must be `None` or a non-negative integer; invalid values raise `ValueError`, while an unavailable root or read failure raises `ScanError`.
+- `Finding` and `ScanReport` are immutable data classes; `to_dict()` returns a dictionary with stable field order.
 
-## 测试
+## Tests
 
-在项目根目录运行：
+Run from the project root:
 
 ```sh
 python -B -m unittest discover -s tests -v
 ```
 
-测试全部基于标准库 `unittest`，使用系统临时目录并在清理阶段删除自建临时内容。设备名、非法字符、尾随空格/句点、空段和长度边界通过纯函数覆盖，不依赖文件系统能创建这些名字。真实目录测试覆盖多层干净目录、只读快照、`--max-depth`、大小写冲突、symlink 跳过与拒绝 symlink 根。对于大小写不敏感的文件系统，创建第二个不同大小写拼写会触发 `SkipTest`；对于没有 symlink 权限或功能的系统，symlink 相关测试标记 skip。读取目录失败的测试用 mock 注入 `PermissionError`，不依赖管理员权限。
+Tests use only the standard-library `unittest`, create temporary directories in the system temporary location, and remove their own temporary data during cleanup. Pure-function tests cover device names, invalid characters, trailing spaces/periods, empty segments, and length boundaries without relying on the file system being able to create those names. Real-directory tests cover clean nested directories, read-only snapshots, `--max-depth`, case collisions, skipping symlinks, and rejecting a symlink root. On case-insensitive file systems, creating a second spelling with different case triggers `SkipTest`; symlink tests are marked skip on systems without symlink support or permission. Directory-read failures are tested by injecting `PermissionError` with a mock, without requiring administrator privileges.
 
-## 已知边界
+## Known boundaries
 
-- 不检查绝对路径、盘符、UNC 前缀或 `..` 路径穿越；输入按相对路径处理。
-- 只检查名称可移植性；Win32 长路径前缀、路径总长度限制和文件系统配额不在检查范围内。
-- `lint_relative_path` 不提供也不执行重命名修复。
+- Absolute paths, drive letters, UNC prefixes, and `..` path traversal are not checked; input is treated as a relative path.
+- Only name portability is checked; Win32 long-path prefixes, total path-length limits, and file-system quotas are outside the check.
+- `lint_relative_path` does not provide or perform rename fixes.
 
-## 许可
+## License
 
-MIT；见 `LICENSE`。
+MIT; see `LICENSE`.

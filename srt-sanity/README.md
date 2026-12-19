@@ -1,5 +1,7 @@
 # srt-sanity
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Offline structural lint for UTF-8 SubRip (`.srt`) subtitle files, using only the Python standard library. It never modifies input, renders media, or uses the network.
 
 ## Usage

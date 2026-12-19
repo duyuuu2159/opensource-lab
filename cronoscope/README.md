@@ -1,5 +1,7 @@
 # cronoscope
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 An offline, standard-library five-field cron expression validator, explainer, and next-run projector. It never schedules or executes commands and makes no network requests.
 
 ## Usage

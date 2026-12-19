@@ -1,5 +1,7 @@
 # gpx-summary
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Offline summary of GPX 1.1 track points. Uses only the Python standard library and never performs network requests or opens referenced documents.
 
 ## Usage

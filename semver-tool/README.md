@@ -1,5 +1,7 @@
 # semver-tool
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A standard-library command-line utility for strict [Semantic Versioning 2.0.0](https://semver.org/). It parses and compares versions, sorts version strings, and increments release components. It performs no network access.
 
 ## Requirements

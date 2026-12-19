@@ -1,5 +1,7 @@
 # rename-plan
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Preview filename changes for direct files in one directory. The program never performs renames and reports collisions before you act on a plan.
 
 ## Run

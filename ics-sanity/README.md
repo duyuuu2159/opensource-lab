@@ -1,5 +1,7 @@
 # ics-sanity
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Offline structural lint for iCalendar (RFC 5545) `.ics` documents. Built with only the Python standard library (3.10+), it never fetches URLs, expands recurrence rules, or modifies input files.
 
 ## Usage

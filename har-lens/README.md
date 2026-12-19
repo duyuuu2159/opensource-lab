@@ -1,5 +1,7 @@
 # har-lens
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 An offline, privacy-preserving performance summary for browser HAR 1.2 captures. It uses only the Python standard library, never fetches URLs, and never includes headers, cookies, post bodies, response content, query values, fragments, or credentials in its output.
 
 ## Usage

@@ -1,5 +1,7 @@
 # log-redact
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Read UTF-8 text or JSON and mask common credential-shaped values without changing the source file. The program never sends content over a network and never prints matched secret values.
 
 ## Run

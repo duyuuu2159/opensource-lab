@@ -1,5 +1,7 @@
 # dedupe-scout
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Find identical files by SHA-256 and print a deterministic JSON report. The tool only reads files; it never deletes or moves them.
 
 ## Run

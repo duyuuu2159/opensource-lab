@@ -1,5 +1,7 @@
 # timebox-report
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Aggregate CSV time logs by project and local date. Required columns are `start`, `end`, and `project`; timestamps use ISO 8601. Input is read-only, and no network or system timezone database is used.
 
 ## Run

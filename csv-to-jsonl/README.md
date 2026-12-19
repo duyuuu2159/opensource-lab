@@ -1,5 +1,7 @@
 # csv-to-jsonl
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Convert a UTF-8 CSV file to JSON Lines (one JSON object per data row). The complete CSV is parsed and validated before any output is emitted or the selected destination is replaced.
 
 ## Usage

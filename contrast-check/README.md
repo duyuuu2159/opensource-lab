@@ -1,10 +1,12 @@
 # contrast-check
 
-离线 WCAG 2.x 色彩对比度检查器。纯 Python 标准库，零依赖；读取本地参数或调色板文件，不访问网络、不写文件。
+[English](README.md) | [简体中文](README.zh-CN.md)
 
-## 安装与运行
+An offline WCAG 2.x color contrast checker. It uses only the Python standard library with zero dependencies; it reads local arguments or a palette file, makes no network requests, and writes no files.
 
-需要 Python 3.9+。在项目目录中直接运行，无需安装：
+## Install and run
+
+Requires Python 3.9+. Run directly from the project directory without installing:
 
 ```sh
 python -m contrast_check ratio "#1f2937" "#ffffff"
@@ -12,29 +14,29 @@ python -m contrast_check matrix "#000000" "#ffffff" "#767676" "#777777"
 python -m contrast_check matrix --file colors.txt
 ```
 
-安装为本地命令（会生成 wheel，使用构建依赖）：`python -m pip install .`，之后用 `contrast-check` 替代 `python -m contrast_check`。离线环境用 `python -m unittest discover -s tests -v` 直接测试源码。
+To install as a local command (this builds a wheel and uses build dependencies), run `python -m pip install .`; then use `contrast-check` in place of `python -m contrast_check`. In an offline environment, test the source directly with `python -m unittest discover -s tests -v`.
 
-## 输入与计算
+## Input and calculations
 
-- 颜色仅接受 `#RGB` 或 `#RRGGBB`（字母大小写均可）。`#aBc` 展开为 `#aabbcc`；省略 `#`、前后空格、颜色名、alpha、`rgb()` 语法均视为无效。
-- 每个 sRGB 通道除以 255；不大于 `0.04045` 时除以 `12.92`，其余按 `((c + 0.055) / 1.055) ** 2.4` 线性化。
-- 相对亮度 `L = 0.2126*R + 0.7152*G + 0.0722*B`；对比度 `(max(L1, L2) + 0.05) / (min(L1, L2) + 0.05)`，范围 1 到 21。
-- 所有阈值对**未舍入**的 ratio 使用 `>=`。JSON 保留完整浮点精度，只比较展示层才自行舍入；例如 `#777777` 对 `#ffffff` 为 4.4781，未达到 4.5。
-- 算法基于 [WCAG 2.1 相对亮度和对比度定义](https://www.w3.org/TR/WCAG21/#dfn-relative-luminance) 与 [WCAG 2.2 对比度最小值](https://www.w3.org/TR/WCAG22/#contrast-minimum)。本工具不分析字号、字体粗细、抗锯齿、透明叠色或实际页面结构，也不声称自动证明合规。
+- Colors accept only `#RGB` or `#RRGGBB` (either letter case). `#aBc` expands to `#aabbcc`; a missing `#`, surrounding spaces, color names, alpha values, and `rgb()` syntax are invalid.
+- Divide each sRGB channel by 255; for values at most `0.04045`, divide by `12.92`; otherwise linearize with `((c + 0.055) / 1.055) ** 2.4`.
+- Relative luminance is `L = 0.2126*R + 0.7152*G + 0.0722*B`; contrast ratio is `(max(L1, L2) + 0.05) / (min(L1, L2) + 0.05)`, ranging from 1 to 21.
+- Every threshold uses `>=` against the **unrounded** ratio. JSON retains full floating-point precision; round only for display if desired. For example, `#777777` against `#ffffff` is 4.4781, below 4.5.
+- The algorithm follows the [WCAG 2.1 relative luminance and contrast definitions](https://www.w3.org/TR/WCAG21/#dfn-relative-luminance) and [WCAG 2.2 minimum contrast](https://www.w3.org/TR/WCAG22/#contrast-minimum). This tool does not analyze font size, font weight, antialiasing, alpha compositing, or actual page structure, and does not claim to automatically prove conformance.
 
-| `passes` 键 | 要求 |
+| `passes` key | Requirement |
 | --- | --- |
 | `aa_normal` | ratio >= 4.5 |
 | `aa_large` | ratio >= 3 |
 | `aaa_normal` | ratio >= 7 |
 | `aaa_large` | ratio >= 4.5 |
-| `ui_non_text` | ratio >= 3，仅做数值比较 |
+| `ui_non_text` | ratio >= 3, numeric comparison only |
 
-## 子命令与稳定 JSON
+## Subcommands and stable JSON
 
 ### `ratio FG BG`
 
-计算前景 `FG` 在背景 `BG` 上的对比度。顺序只影响输出中的 `foreground` / `background` 标签，ratio 相同。
+Calculates the contrast of foreground `FG` on background `BG`. The order changes only the `foreground` / `background` labels in the output; the ratio is the same.
 
 ```json
 {
@@ -51,43 +53,43 @@ python -m contrast_check matrix --file colors.txt
 }
 ```
 
-### `matrix COLORS...` 与 `matrix --file PATH`
+### `matrix COLORS...` and `matrix --file PATH`
 
-两种输入二选一，不能混用。选择 COLOR 参数时，每个位置传一个颜色；`--file` 可与颜色参数放在子命令后的任意位置。
+Choose exactly one of the two input modes; they cannot be combined. With COLOR arguments, pass one color per argument. `--file` can appear anywhere after the subcommand.
 
-文件为 UTF-8（可带 BOM）。每行一个颜色，行首/行尾空白忽略；空行忽略；**第一个非空白字符为分号 `;` 的行是注释**。`#` 永远作为十六进制颜色开头，不是行注释；行内注释也不支持。例如 `#abc` 是颜色，`; #abc` 是注释，`#fff ; 主色` 因带额外文本而无效。注释与空白行不占颜色名额。
+The file is UTF-8 and may include a BOM. Each line contains one color; leading and trailing whitespace is ignored, and blank lines are skipped. **A line whose first non-whitespace character is a semicolon `;` is a comment.** `#` always starts a hexadecimal color and is never a line-comment marker; inline comments are unsupported. For example, `#abc` is a color, `; #abc` is a comment, and `#fff ; primary` is invalid because it has extra text. Comments and blank lines do not count as colors.
 
-先规范化、去重，再按 RGB 数值排序（等价于小写六位十六进制字符串排序）。对所有不同的无序颜色对只算一次，每对以排序靠前的颜色为 `foreground`，另一个为 `background`。因此 N 个不同颜色恰有 `N*(N-1)/2` 个 `pairs`；相同颜色不产生对，也不是对角线矩阵。
+Colors are normalized and deduplicated first, then sorted by RGB value (equivalent to sorting lowercase six-digit hexadecimal strings). Each distinct unordered pair is calculated exactly once; the earlier sorted color is `foreground` and the other is `background`. Thus N distinct colors produce exactly `N*(N-1)/2` `pairs`; duplicate colors produce no pair, and this is not a diagonal matrix.
 
-输出顶层字段（顺序固定，2 空格缩进，ASCII 转义，末尾换行）：
+Top-level output fields (fixed order, two-space indentation, ASCII escaping, trailing newline):
 
-- `colors`：去重排序后的标准小写 `#rrggbb` 数组，也是最高/最低组合平局时的决定顺序。
-- `pairs`：全部无序对的报告数组，每项字段和 `ratio` 输出相同。
-- `highest_contrast` / `lowest_contrast`：对比度最高/最低的组合对象，平局取 `pairs` 中最早的一个。
-- `aa_normal_pass_count`：`pairs` 中 `passes.aa_normal` 为 true 的对数（不是颜色数）。
-- `near_pairs`：`ratio < 1.25` 的完整报告对象数组，保持 `pairs` 顺序。
+- `colors`: deduplicated, sorted array of canonical lowercase `#rrggbb` values; it also determines tie order for highest/lowest combinations.
+- `pairs`: array of reports for every unordered pair, with the same fields as the `ratio` output.
+- `highest_contrast` / `lowest_contrast`: objects for the highest/lowest contrast pairs; ties select the earliest pair in `pairs`.
+- `aa_normal_pass_count`: number of pairs in `pairs` for which `passes.aa_normal` is true (not the number of colors).
+- `near_pairs`: full report objects for pairs with `ratio < 1.25`, in `pairs` order.
 
-**近色对是启发式**：对比度衡量亮度分离，不衡量色相、饱和度、色觉可辨性或实际图形尺寸。1.25 只是筛出视觉上低亮差的候选，不是 WCAG 门槛或可访问性结论。例如纯黑对 `#2e2e2e` 的 ratio 为 1.5464，不列入近色对，却不代表满足任何文本标准。
+**Near-color pairs are a heuristic**: contrast measures luminance separation, not hue, saturation, color-vision distinguishability, or actual graphic size. The 1.25 value only filters candidates with low visual luminance difference; it is not a WCAG threshold or an accessibility conclusion. For example, pure black against `#2e2e2e` has a ratio of 1.5464 and is not listed as a near pair, but that does not mean it meets any text standard.
 
 ```sh
 python -m contrast_check matrix "#000000" "#2e2e2e" "#e4e4e4" "#ffffff"
 ```
 
-## 错误与退出码
+## Errors and exit status
 
-| 退出码 | 含义 |
+| Exit code | Meaning |
 | --- | --- |
-| `0` | 成功，stdout 为完整 JSON |
-| `2` | 参数、颜色或调色板输入错误，stderr 给出原因，stdout 为空 |
+| `0` | Success; stdout contains complete JSON |
+| `2` | Invalid arguments, color, or palette input; stderr gives the reason and stdout is empty |
 
-无效颜色、未知或缺失的子命令/参数、同时给 `--file` 与 COLORS、文件不可读/非 UTF-8、文件某行无效、去重后少于 2 个不同颜色，均以退出码 2 结束。CLI 错误诊断行格式为 `contrast-check: error: ...`；文件行错误带路径与从 1 开始的行号。Python 直接调用核心函数时，输入错误抛出 `ContrastCheckError` 子类（`InvalidColorError` 或 `PaletteError`，均为 `ValueError` 子类）。
+Invalid colors; unknown or missing subcommands/arguments; supplying both `--file` and COLORS; unreadable or non-UTF-8 files; invalid lines in a file; and fewer than two distinct colors after deduplication all exit with code 2. CLI diagnostic lines use the format `contrast-check: error: ...`; file-line errors include the path and 1-based line number. When calling core functions directly from Python, input errors raise a `ContrastCheckError` subclass (`InvalidColorError` or `PaletteError`), both of which are subclasses of `ValueError`.
 
 ```sh
 python -m contrast_check ratio "#12345" "#ffffff"; echo $?  # 2
-python -m contrast_check matrix "#AbC" "#aabbcc"; echo $?   # 2，去重后仅一色
+python -m contrast_check matrix "#AbC" "#aabbcc"; echo $?   # 2, only one color after deduplication
 ```
 
-## 作为库调用
+## Use as a library
 
 ```python
 from contrast_check import build_matrix, contrast_report, contrast_ratio
@@ -98,10 +100,10 @@ result = build_matrix(["#000", "#2E2E2E", "#e4e4e4", "#fff"])
 assert len(result["pairs"]) == 6
 ```
 
-`parse_color` 返回 `(r, g, b)` 整数三元组；`relative_luminance` / `contrast_ratio` 也接受 0..255 的 RGB 三元组（布尔值不当作通道）。`wcag_passes` 只接收 ratio；`read_palette` 返回三元组列表；`render_json` 输出稳定末尾换行的文本。
+`parse_color` returns an integer `(r, g, b)` tuple; `relative_luminance` / `contrast_ratio` also accept RGB tuples in the range 0..255 (booleans are not treated as channels). `wcag_passes` accepts only a ratio; `read_palette` returns a list of tuples; `render_json` returns stable text with a trailing newline.
 
-## 测试与许可证
+## Tests and license
 
-测试位于 `tests/`，用标准库 `unittest`，覆盖解析、亮度、极值、各阈值边界、无效输入、矩阵去重/排序/对称、CLI 退出码与 stderr；测试只读输入并用临时文件检查调色板。
+Tests are in `tests/` and use the standard-library `unittest`. They cover parsing, luminance, extremes, each threshold boundary, invalid input, matrix deduplication/sorting/symmetry, CLI exit codes and stderr; tests use read-only input and temporary files for palettes.
 
-MIT，见 [LICENSE](LICENSE)。
+MIT; see [LICENSE](LICENSE).

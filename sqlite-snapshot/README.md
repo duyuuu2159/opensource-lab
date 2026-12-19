@@ -1,5 +1,7 @@
 # sqlite-snapshot
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Read-only SQLite schema exporter for Python 3.10+. Uses only the standard library.
 
 Exports tables and views, column metadata, indexes, foreign keys, and optionally table row counts. It never emits table data rows and excludes SQLite internal `sqlite_` objects.

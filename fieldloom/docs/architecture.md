@@ -1,5 +1,7 @@
 # Fieldloom architecture
 
+[English](architecture.md) | [简体中文](architecture.zh-CN.md)
+
 Fieldloom turns a JSON recipe into deterministic RGB pixels, SVG paths, or both. This note explains the data flow, numerical choices, and reproducibility guarantees.
 
 ## Data flow
@@ -15,7 +17,7 @@ Fieldloom turns a JSON recipe into deterministic RGB pixels, SVG paths, or both.
 - fBm uses an explicit 64-bit integer mixing function rather than Python's randomized `hash()`.
 - SVG streamline starts use a local `random.Random(seed)` instance; global random state is untouched.
 - PNG output has no timestamps or ancillary metadata. The same bytes, recipe, options, and Python implementation yield byte-identical output.
-- JSON manifests are sorted and use stable indentation; file paths in a manifest are absolute because they identify the requested output directory.
+- JSON manifests are sorted and use stable indentation; file paths use the output-directory representation passed to the command.
 
 ## Safety and limits
 
