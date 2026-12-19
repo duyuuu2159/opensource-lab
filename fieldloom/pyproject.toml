@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fieldloom"
+version = "1.0.0"
+description = "Deterministic procedural field art: standard-library rasters, SVG posters, and JSON recipes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+fieldloom = "fieldloom.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["fieldloom*"]

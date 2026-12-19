@@ -1,0 +1,73 @@
+{
+  "name": "ember-metaballs",
+  "width": 800,
+  "height": 500,
+  "mode": "both",
+  "field": {
+    "type": "metaballs",
+    "balls": [
+      {
+        "x": 0.3,
+        "y": 0.46,
+        "r": 0.145,
+        "weight": 1
+      },
+      {
+        "x": 0.66,
+        "y": 0.38,
+        "r": 0.16,
+        "weight": 0.95
+      },
+      {
+        "x": 0.5,
+        "y": 0.68,
+        "r": 0.18,
+        "weight": 0.85
+      },
+      {
+        "x": 0.17,
+        "y": 0.74,
+        "r": 0.09,
+        "weight": 0.6
+      },
+      {
+        "x": 0.83,
+        "y": 0.7,
+        "r": 0.085,
+        "weight": 0.55
+      }
+    ]
+  },
+  "color": {
+    "palette": "ember",
+    "space": "linear",
+    "cyclic": false,
+    "invert": false,
+    "clip": [
+      3,
+      97
+    ],
+    "gamma": 0.85
+  },
+  "flow": {
+    "type": "swirl",
+    "center": [
+      0.5,
+      0.47
+    ],
+    "strength": 1.15,
+    "radius": 0.38
+  },
+  "poster": {
+    "streamlines": 300,
+    "steps": 80,
+    "step": 0.006,
+    "opacity": 0.55,
+    "stroke_width": 1,
+    "background": "#0b0710",
+    "seed": 11
+  },
+  "png": {
+    "compress_level": 7
+  }
+}

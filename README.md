@@ -1,6 +1,6 @@
 # OpenSourceLab
 
-An open-source monorepo of 34 small, independent Python command-line tools. Runtime code uses only the Python standard library. Every project has its own package, README, tests, and MIT license.
+An open-source monorepo of 35 small, independent Python command-line tools. Runtime code uses only the Python standard library. Every project has its own package, README, tests, and MIT license.
 
 | Project | Purpose |
 |---|---|
@@ -13,6 +13,7 @@ An open-source monorepo of 34 small, independent Python command-line tools. Runt
 | `dirindex` | Build deterministic file manifests. |
 | `eml-audit` | Inspect RFC 5322 email headers and attachment metadata without exposing body content. |
 | `env-audit` | Compare `.env` keys without exposing values. |
+| `fieldloom` | Render deterministic procedural field art as RGB PNGs and SVG posters. |
 | `glyphguard` | Screen text and domains for homoglyphs and invisible controls. |
 | `gpx-summary` | Summarize GPX 1.1 tracks offline: distance, elevation gain/loss, and duration. |
 | `hashledger` | Create and verify SHA-256 manifests. |

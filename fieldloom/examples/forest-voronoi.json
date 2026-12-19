@@ -1,0 +1,116 @@
+{
+  "name": "forest-voronoi",
+  "width": 800,
+  "height": 500,
+  "mode": "raster",
+  "field": {
+    "type": "voronoi",
+    "scale": 1,
+    "points": [
+      [
+        0.08,
+        0.12
+      ],
+      [
+        0.27,
+        0.08
+      ],
+      [
+        0.47,
+        0.16
+      ],
+      [
+        0.69,
+        0.07
+      ],
+      [
+        0.89,
+        0.18
+      ],
+      [
+        0.05,
+        0.39
+      ],
+      [
+        0.25,
+        0.37
+      ],
+      [
+        0.46,
+        0.43
+      ],
+      [
+        0.67,
+        0.32
+      ],
+      [
+        0.92,
+        0.45
+      ],
+      [
+        0.13,
+        0.68
+      ],
+      [
+        0.33,
+        0.63
+      ],
+      [
+        0.56,
+        0.72
+      ],
+      [
+        0.78,
+        0.61
+      ],
+      [
+        0.93,
+        0.82
+      ],
+      [
+        0.22,
+        0.91
+      ],
+      [
+        0.47,
+        0.94
+      ],
+      [
+        0.72,
+        0.89
+      ]
+    ]
+  },
+  "color": {
+    "palette": "forest",
+    "space": "linear",
+    "cyclic": false,
+    "invert": false,
+    "clip": [
+      1,
+      99
+    ],
+    "gamma": 0.9
+  },
+  "flow": {
+    "type": "curl_noise",
+    "seed": 4,
+    "scale": 2.5,
+    "octaves": 2,
+    "gain": 0.5,
+    "lacunarity": 2,
+    "strength": 1
+  },
+  "poster": {
+    "streamlines": 240,
+    "steps": 64,
+    "step": 0.006,
+    "opacity": 0.55,
+    "stroke_width": 0.9,
+    "background": "#06140c",
+    "seed": 4
+  },
+  "png": {
+    "compress_level": 6
+  }
+}

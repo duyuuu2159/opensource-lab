@@ -1,0 +1,46 @@
+{
+  "name": "neon-currents",
+  "width": 800,
+  "height": 500,
+  "mode": "poster",
+  "field": {
+    "type": "fbm",
+    "seed": 42,
+    "scale": 3.2,
+    "octaves": 4,
+    "gain": 0.55,
+    "lacunarity": 2
+  },
+  "color": {
+    "palette": "neon",
+    "space": "srgb",
+    "cyclic": false,
+    "invert": false,
+    "clip": [
+      2,
+      98
+    ],
+    "gamma": 1
+  },
+  "flow": {
+    "type": "curl_noise",
+    "seed": 17,
+    "scale": 2.7,
+    "octaves": 3,
+    "gain": 0.5,
+    "lacunarity": 2,
+    "strength": 1.15
+  },
+  "poster": {
+    "streamlines": 360,
+    "steps": 80,
+    "step": 0.005,
+    "opacity": 0.5,
+    "stroke_width": 0.8,
+    "background": "#08001a",
+    "seed": 17
+  },
+  "png": {
+    "compress_level": 6
+  }
+}

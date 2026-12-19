@@ -1,0 +1,48 @@
+{
+  "name": "tide-swirl",
+  "width": 800,
+  "height": 500,
+  "mode": "poster",
+  "field": {
+    "type": "radial",
+    "center": [
+      0.52,
+      0.48
+    ],
+    "frequency": 8.5,
+    "phase": 0.4,
+    "decay": 0.5
+  },
+  "color": {
+    "palette": "ocean",
+    "space": "linear",
+    "cyclic": false,
+    "invert": false,
+    "clip": [
+      2,
+      98
+    ],
+    "gamma": 1
+  },
+  "flow": {
+    "type": "swirl",
+    "center": [
+      0.5,
+      0.5
+    ],
+    "strength": 1.35,
+    "radius": 0.4
+  },
+  "poster": {
+    "streamlines": 320,
+    "steps": 90,
+    "step": 0.0045,
+    "opacity": 0.6,
+    "stroke_width": 0.85,
+    "background": "#020b1c",
+    "seed": 5
+  },
+  "png": {
+    "compress_level": 6
+  }
+}
