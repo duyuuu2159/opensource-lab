@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "har-lens"
+version = "0.1.0"
+description = "Offline privacy-preserving HAR 1.2 performance summarizer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+har-lens = "har_lens.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["har_lens*"]

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glyphguard"
+version = "1.0.0"
+description = "Heuristic offline screening for Unicode confusables and invisible controls"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+glyphguard = "glyphguard.core:main"
+
+[tool.setuptools]
+packages = ["glyphguard"]
