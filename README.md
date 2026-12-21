@@ -8,6 +8,10 @@ An open-source monorepo of 35 independent Python command-line tools. Runtime cod
 
 [Fieldloom](fieldloom/README.md) turns reproducible JSON recipes into RGB PNG artwork and standalone SVG streamline posters. Explore its [gallery](fieldloom/README.md#gallery) and [example recipes](fieldloom/examples/).
 
+## Project guide
+
+Use the [project guide](docs/PROJECTS.md) to choose a tool by job and review the repository-wide regression gate.
+
 ## Projects
 
 | Project | Purpose |

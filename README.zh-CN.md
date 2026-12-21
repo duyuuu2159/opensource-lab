@@ -8,6 +8,10 @@
 
 [Fieldloom](fieldloom/README.zh-CN.md) 将可复现的 JSON 配方转为 RGB PNG 生成艺术图像与独立 SVG 流线海报。浏览[项目画廊](fieldloom/README.md#gallery)和[示例配方](fieldloom/examples/)，即可开始创作。
 
+## 项目导航
+
+需要按场景挑选工具时，先看[中文项目导航](docs/PROJECTS.zh-CN.md)；其中包含实用流水线、质量门槛和全部项目的可点击说明。
+
 ## 项目列表
 
 | 项目 | 功能 |
