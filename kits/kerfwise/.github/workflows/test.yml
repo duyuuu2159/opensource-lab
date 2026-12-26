@@ -1,0 +1,41 @@
+name: verify
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.12", "3.14"]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Source tests
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Wheel tests without the source path
+        run: |
+          python -m pip wheel . --no-deps -w dist
+          python -m pip install --no-index --no-deps dist/*.whl
+          python -I -c "import kerfwise; print(kerfwise.__file__); assert 'site-packages' in kerfwise.__file__"
+          python -I -m unittest discover -s tests -v
+      - name: Replay and compare the portable application
+        run: |
+          kerfwise plan examples/gallery.json -o out/first
+          kerfwise plan examples/gallery-next.json --inventory out/first/inventory.json -o out/second
+          kerfwise plan examples/工坊.json --lang zh -o out/studio
+          python tools/portable.py
+          python -I dist/kerfwise.pyz check out/first --job examples/gallery.json
+          python -I dist/kerfwise.pyz check out/second --job examples/gallery-next.json --inventory out/first/inventory.json
+          python -I dist/kerfwise.pyz check out/studio --job examples/工坊.json
+          git diff --no-index --exit-code docs/gallery.svg out/first/atlas.svg
+          git diff --no-index --exit-code docs/studio.svg out/studio/atlas.svg

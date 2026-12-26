@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shoalpack"
+version = "1.0.0"
+description = "Bind multiple Git source archives into a reproducible offline handoff with a bilingual index."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{name = "ShoalPack contributors"}]
+dependencies = []
+keywords = ["reproducible", "git", "source", "offline", "release"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.scripts]
+shoalpack = "shoalpack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["shoalpack*"]

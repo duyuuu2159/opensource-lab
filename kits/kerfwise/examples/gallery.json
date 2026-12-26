@@ -1,0 +1,21 @@
+{
+  "name": "North wall / gallery frames",
+  "unit": "mm",
+  "kerf": "3.2",
+  "trim_start": 6,
+  "trim_end": 6,
+  "save_at": 180,
+  "stock": [
+    {"id": "OAK-06", "profile": "Oak 30 × 18", "length": "985.5", "qty": 1, "kind": "remnant"},
+    {"id": "OAK-18", "profile": "Oak 30 × 18", "length": 1800, "qty": 2},
+    {"id": "OAK-24", "profile": "Oak 30 × 18", "length": 2400, "qty": 3},
+    {"id": "ASH-02", "profile": "Ash 20 × 15", "length": 1120, "qty": 1, "kind": "remnant"},
+    {"id": "ASH-20", "profile": "Ash 20 × 15", "length": 2000, "qty": 2}
+  ],
+  "parts": [
+    {"id": "Portrait / rail", "profile": "Oak 30 × 18", "length": "610.25", "qty": 4},
+    {"id": "Portrait / stile", "profile": "Oak 30 × 18", "length": "410.75", "qty": 4},
+    {"id": "Study / rail", "profile": "Ash 20 × 15", "length": 840, "qty": 2},
+    {"id": "Study / stile", "profile": "Ash 20 × 15", "length": "405.5", "qty": 2}
+  ]
+}

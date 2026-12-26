@@ -1,0 +1,3 @@
+include README.zh-CN.md CONTRIBUTING.md
+recursive-include examples *.png *.svg *.csv *.json *.py *.html
+recursive-include tests *.py

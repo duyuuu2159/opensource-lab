@@ -1,0 +1,1366 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 2100 2970" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Low Tide — chart 3 of 4</title>
+<rect x="0" y="0" width="2100" height="2970" fill="white"/>
+<rect x="126" y="107" width="30" height="30" fill="#006856"/>
+<rect x="166" y="103" width="28" height="28" fill="#E4633F" transform="rotate(45 180 117)"/>
+<rect x="126" y="143" width="30" height="30" fill="#142F38"/>
+<rect x="162" y="143" width="30" height="30" fill="#006856"/>
+<text x="222" y="163" fill="#142F38" font-size="60" font-weight="800" text-anchor="start" letter-spacing="-2">TileLoom</text>
+<text x="535" y="159" fill="#142F38" font-size="46" font-weight="600" text-anchor="start" letter-spacing="0">Low Tide</text>
+<text x="1975" y="156" fill="#006856" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">SHEET 03 / 04</text>
+<path d="M125 202L1975 202" stroke="#142F38" stroke-width="4"/>
+<text x="125" y="251" fill="#142F38" font-size="31" font-weight="700" text-anchor="start" letter-spacing="1">COLUMNS  1–27     /     ROWS  37–72</text>
+<text x="1975" y="251" fill="#455F65" font-size="29" font-weight="700" text-anchor="end" letter-spacing="1">ACROSS 1/2    DOWN 2/2</text>
+<g shape-rendering="crispEdges" class="tiles">
+<rect x="375" y="432" width="200" height="50" fill="#142F46"/>
+<rect x="575" y="432" width="150" height="50" fill="#186374"/>
+<rect x="725" y="432" width="200" height="50" fill="#142F46"/>
+<rect x="925" y="432" width="150" height="50" fill="#FFA26B"/>
+<rect x="1075" y="432" width="300" height="50" fill="#FFF1CA"/>
+<rect x="1375" y="432" width="100" height="50" fill="#FFA26B"/>
+<rect x="1475" y="432" width="50" height="50" fill="#142F46"/>
+<rect x="1525" y="432" width="50" height="50" fill="#FFA26B"/>
+<rect x="1575" y="432" width="50" height="50" fill="#FFF1CA"/>
+<rect x="1625" y="432" width="100" height="50" fill="#142F46"/>
+<rect x="375" y="482" width="100" height="50" fill="#287979"/>
+<rect x="475" y="482" width="50" height="50" fill="#142F46"/>
+<rect x="525" y="482" width="50" height="50" fill="#287979"/>
+<rect x="575" y="482" width="150" height="50" fill="#186374"/>
+<rect x="725" y="482" width="50" height="50" fill="#142F46"/>
+<rect x="775" y="482" width="100" height="50" fill="#287979"/>
+<rect x="875" y="482" width="50" height="50" fill="#142F46"/>
+<rect x="925" y="482" width="150" height="50" fill="#FFA26B"/>
+<rect x="1075" y="482" width="300" height="50" fill="#FFF1CA"/>
+<rect x="1375" y="482" width="100" height="50" fill="#FFA26B"/>
+<rect x="1475" y="482" width="50" height="50" fill="#142F46"/>
+<rect x="1525" y="482" width="50" height="50" fill="#FFA26B"/>
+<rect x="1575" y="482" width="50" height="50" fill="#FFF1CA"/>
+<rect x="1625" y="482" width="100" height="50" fill="#142F46"/>
+<rect x="375" y="532" width="100" height="50" fill="#287979"/>
+<rect x="475" y="532" width="50" height="50" fill="#142F46"/>
+<rect x="525" y="532" width="50" height="50" fill="#287979"/>
+<rect x="575" y="532" width="150" height="50" fill="#186374"/>
+<rect x="725" y="532" width="50" height="50" fill="#142F46"/>
+<rect x="775" y="532" width="250" height="50" fill="#287979"/>
+<rect x="1025" y="532" width="50" height="50" fill="#FFA26B"/>
+<rect x="1075" y="532" width="300" height="50" fill="#FFF1CA"/>
+<rect x="1375" y="532" width="200" height="50" fill="#FFA26B"/>
+<rect x="1575" y="532" width="50" height="50" fill="#FFF1CA"/>
+<rect x="1625" y="532" width="100" height="50" fill="#142F46"/>
+<rect x="375" y="582" width="100" height="50" fill="#287979"/>
+<rect x="475" y="582" width="50" height="50" fill="#142F46"/>
+<rect x="525" y="582" width="250" height="50" fill="#186374"/>
+<rect x="775" y="582" width="250" height="50" fill="#287979"/>
+<rect x="1025" y="582" width="450" height="50" fill="#FFC85E"/>
+<rect x="1475" y="582" width="100" height="50" fill="#287979"/>
+<rect x="1575" y="582" width="150" height="50" fill="#142F46"/>
+<rect x="375" y="632" width="100" height="50" fill="#287979"/>
+<rect x="475" y="632" width="50" height="50" fill="#142F46"/>
+<rect x="525" y="632" width="250" height="50" fill="#186374"/>
+<rect x="775" y="632" width="200" height="50" fill="#287979"/>
+<rect x="975" y="632" width="550" height="50" fill="#FFC85E"/>
+<rect x="1525" y="632" width="150" height="50" fill="#287979"/>
+<rect x="1675" y="632" width="50" height="50" fill="#142F46"/>
+<rect x="375" y="682" width="100" height="50" fill="#287979"/>
+<rect x="475" y="682" width="350" height="50" fill="#186374"/>
+<rect x="825" y="682" width="100" height="50" fill="#287979"/>
+<rect x="925" y="682" width="700" height="50" fill="#FFC85E"/>
+<rect x="1625" y="682" width="100" height="50" fill="#287979"/>
+<rect x="375" y="732" width="100" height="50" fill="#287979"/>
+<rect x="475" y="732" width="50" height="50" fill="#142F46"/>
+<rect x="525" y="732" width="100" height="50" fill="#287979"/>
+<rect x="625" y="732" width="50" height="50" fill="#186374"/>
+<rect x="675" y="732" width="200" height="50" fill="#287979"/>
+<rect x="875" y="732" width="400" height="50" fill="#FFC85E"/>
+<rect x="1275" y="732" width="450" height="50" fill="#287979"/>
+<rect x="375" y="782" width="250" height="50" fill="#287979"/>
+<rect x="625" y="782" width="50" height="50" fill="#186374"/>
+<rect x="675" y="782" width="150" height="50" fill="#287979"/>
+<rect x="825" y="782" width="50" height="50" fill="#FFC85E"/>
+<rect x="875" y="782" width="100" height="50" fill="#287979"/>
+<rect x="975" y="782" width="600" height="50" fill="#142F46"/>
+<rect x="1575" y="782" width="50" height="50" fill="#287979"/>
+<rect x="1625" y="782" width="100" height="50" fill="#142F46"/>
+<rect x="375" y="832" width="250" height="50" fill="#287979"/>
+<rect x="625" y="832" width="50" height="50" fill="#186374"/>
+<rect x="675" y="832" width="150" height="50" fill="#287979"/>
+<rect x="825" y="832" width="900" height="50" fill="#142F46"/>
+<rect x="375" y="882" width="50" height="50" fill="#287979"/>
+<rect x="425" y="882" width="200" height="50" fill="#142F46"/>
+<rect x="625" y="882" width="50" height="50" fill="#186374"/>
+<rect x="675" y="882" width="1050" height="50" fill="#142F46"/>
+<rect x="375" y="932" width="550" height="50" fill="#142F46"/>
+<rect x="925" y="932" width="50" height="50" fill="#394565"/>
+<rect x="975" y="932" width="750" height="50" fill="#142F46"/>
+<rect x="375" y="982" width="350" height="50" fill="#142F46"/>
+<rect x="725" y="982" width="500" height="50" fill="#394565"/>
+<rect x="1225" y="982" width="450" height="50" fill="#142F46"/>
+<rect x="1675" y="982" width="50" height="50" fill="#186374"/>
+<rect x="375" y="1032" width="300" height="50" fill="#142F46"/>
+<rect x="675" y="1032" width="450" height="50" fill="#394565"/>
+<rect x="1125" y="1032" width="100" height="50" fill="#142F46"/>
+<rect x="1225" y="1032" width="500" height="50" fill="#186374"/>
+<rect x="375" y="1082" width="150" height="50" fill="#394565"/>
+<rect x="525" y="1082" width="150" height="50" fill="#142F46"/>
+<rect x="675" y="1082" width="300" height="50" fill="#394565"/>
+<rect x="975" y="1082" width="200" height="50" fill="#142F46"/>
+<rect x="1175" y="1082" width="500" height="50" fill="#186374"/>
+<rect x="1675" y="1082" width="50" height="50" fill="#7BC0B4"/>
+<rect x="375" y="1132" width="150" height="50" fill="#394565"/>
+<rect x="525" y="1132" width="150" height="50" fill="#142F46"/>
+<rect x="675" y="1132" width="200" height="50" fill="#394565"/>
+<rect x="875" y="1132" width="250" height="50" fill="#142F46"/>
+<rect x="1125" y="1132" width="600" height="50" fill="#186374"/>
+<rect x="375" y="1182" width="100" height="50" fill="#394565"/>
+<rect x="475" y="1182" width="250" height="50" fill="#142F46"/>
+<rect x="725" y="1182" width="50" height="50" fill="#394565"/>
+<rect x="775" y="1182" width="300" height="50" fill="#142F46"/>
+<rect x="1075" y="1182" width="650" height="50" fill="#186374"/>
+<rect x="375" y="1232" width="50" height="50" fill="#394565"/>
+<rect x="425" y="1232" width="600" height="50" fill="#142F46"/>
+<rect x="1025" y="1232" width="300" height="50" fill="#186374"/>
+<rect x="1325" y="1232" width="250" height="50" fill="#7BC0B4"/>
+<rect x="1575" y="1232" width="150" height="50" fill="#186374"/>
+<rect x="375" y="1282" width="500" height="50" fill="#142F46"/>
+<rect x="875" y="1282" width="100" height="50" fill="#186374"/>
+<rect x="975" y="1282" width="50" height="50" fill="#142F46"/>
+<rect x="1025" y="1282" width="650" height="50" fill="#186374"/>
+<rect x="1675" y="1282" width="50" height="50" fill="#287979"/>
+<rect x="375" y="1332" width="350" height="50" fill="#142F46"/>
+<rect x="725" y="1332" width="50" height="50" fill="#394565"/>
+<rect x="775" y="1332" width="150" height="50" fill="#186374"/>
+<rect x="925" y="1332" width="150" height="50" fill="#142F46"/>
+<rect x="1075" y="1332" width="650" height="50" fill="#186374"/>
+<rect x="375" y="1382" width="50" height="50" fill="#186374"/>
+<rect x="425" y="1382" width="350" height="50" fill="#142F46"/>
+<rect x="775" y="1382" width="100" height="50" fill="#394565"/>
+<rect x="875" y="1382" width="50" height="50" fill="#186374"/>
+<rect x="925" y="1382" width="150" height="50" fill="#142F46"/>
+<rect x="1075" y="1382" width="650" height="50" fill="#186374"/>
+<rect x="375" y="1432" width="50" height="50" fill="#186374"/>
+<rect x="425" y="1432" width="350" height="50" fill="#142F46"/>
+<rect x="775" y="1432" width="150" height="50" fill="#394565"/>
+<rect x="925" y="1432" width="150" height="50" fill="#142F46"/>
+<rect x="1075" y="1432" width="50" height="50" fill="#394565"/>
+<rect x="1125" y="1432" width="500" height="50" fill="#287979"/>
+<rect x="1625" y="1432" width="100" height="50" fill="#186374"/>
+<rect x="375" y="1482" width="50" height="50" fill="#186374"/>
+<rect x="425" y="1482" width="50" height="50" fill="#394565"/>
+<rect x="475" y="1482" width="250" height="50" fill="#142F46"/>
+<rect x="725" y="1482" width="50" height="50" fill="#287979"/>
+<rect x="775" y="1482" width="150" height="50" fill="#394565"/>
+<rect x="925" y="1482" width="150" height="50" fill="#142F46"/>
+<rect x="1075" y="1482" width="100" height="50" fill="#394565"/>
+<rect x="1175" y="1482" width="250" height="50" fill="#7BC0B4"/>
+<rect x="1425" y="1482" width="250" height="50" fill="#186374"/>
+<rect x="1675" y="1482" width="50" height="50" fill="#287979"/>
+<rect x="375" y="1532" width="50" height="50" fill="#394565"/>
+<rect x="425" y="1532" width="300" height="50" fill="#142F46"/>
+<rect x="725" y="1532" width="50" height="50" fill="#287979"/>
+<rect x="775" y="1532" width="100" height="50" fill="#394565"/>
+<rect x="875" y="1532" width="250" height="50" fill="#142F46"/>
+<rect x="1125" y="1532" width="100" height="50" fill="#394565"/>
+<rect x="1225" y="1532" width="200" height="50" fill="#186374"/>
+<rect x="1425" y="1532" width="300" height="50" fill="#287979"/>
+<rect x="375" y="1582" width="350" height="50" fill="#142F46"/>
+<rect x="725" y="1582" width="50" height="50" fill="#287979"/>
+<rect x="775" y="1582" width="100" height="50" fill="#394565"/>
+<rect x="875" y="1582" width="250" height="50" fill="#142F46"/>
+<rect x="1125" y="1582" width="150" height="50" fill="#394565"/>
+<rect x="1275" y="1582" width="450" height="50" fill="#186374"/>
+<rect x="375" y="1632" width="300" height="50" fill="#142F46"/>
+<rect x="675" y="1632" width="150" height="50" fill="#287979"/>
+<rect x="825" y="1632" width="50" height="50" fill="#394565"/>
+<rect x="875" y="1632" width="250" height="50" fill="#142F46"/>
+<rect x="1125" y="1632" width="200" height="50" fill="#394565"/>
+<rect x="1325" y="1632" width="150" height="50" fill="#186374"/>
+<rect x="1475" y="1632" width="200" height="50" fill="#7BC0B4"/>
+<rect x="1675" y="1632" width="50" height="50" fill="#186374"/>
+<rect x="375" y="1682" width="300" height="50" fill="#142F46"/>
+<rect x="675" y="1682" width="150" height="50" fill="#287979"/>
+<rect x="825" y="1682" width="300" height="50" fill="#142F46"/>
+<rect x="1125" y="1682" width="300" height="50" fill="#394565"/>
+<rect x="1425" y="1682" width="300" height="50" fill="#186374"/>
+<rect x="375" y="1732" width="300" height="50" fill="#142F46"/>
+<rect x="675" y="1732" width="150" height="50" fill="#287979"/>
+<rect x="825" y="1732" width="350" height="50" fill="#142F46"/>
+<rect x="1175" y="1732" width="50" height="50" fill="#394565"/>
+<rect x="1225" y="1732" width="50" height="50" fill="#186374"/>
+<rect x="1275" y="1732" width="200" height="50" fill="#394565"/>
+<rect x="1475" y="1732" width="250" height="50" fill="#186374"/>
+<rect x="375" y="1782" width="300" height="50" fill="#142F46"/>
+<rect x="675" y="1782" width="150" height="50" fill="#287979"/>
+<rect x="825" y="1782" width="400" height="50" fill="#142F46"/>
+<rect x="1225" y="1782" width="50" height="50" fill="#186374"/>
+<rect x="1275" y="1782" width="250" height="50" fill="#394565"/>
+<rect x="1525" y="1782" width="200" height="50" fill="#186374"/>
+<rect x="375" y="1832" width="250" height="50" fill="#142F46"/>
+<rect x="625" y="1832" width="250" height="50" fill="#287979"/>
+<rect x="875" y="1832" width="350" height="50" fill="#142F46"/>
+<rect x="1225" y="1832" width="50" height="50" fill="#186374"/>
+<rect x="1275" y="1832" width="50" height="50" fill="#142F46"/>
+<rect x="1325" y="1832" width="250" height="50" fill="#394565"/>
+<rect x="1575" y="1832" width="150" height="50" fill="#186374"/>
+<rect x="375" y="1882" width="250" height="50" fill="#142F46"/>
+<rect x="625" y="1882" width="250" height="50" fill="#287979"/>
+<rect x="875" y="1882" width="300" height="50" fill="#142F46"/>
+<rect x="1175" y="1882" width="150" height="50" fill="#186374"/>
+<rect x="1325" y="1882" width="100" height="50" fill="#142F46"/>
+<rect x="1425" y="1882" width="200" height="50" fill="#394565"/>
+<rect x="1625" y="1882" width="100" height="50" fill="#186374"/>
+<rect x="375" y="1932" width="250" height="50" fill="#142F46"/>
+<rect x="625" y="1932" width="250" height="50" fill="#287979"/>
+<rect x="875" y="1932" width="300" height="50" fill="#142F46"/>
+<rect x="1175" y="1932" width="150" height="50" fill="#186374"/>
+<rect x="1325" y="1932" width="200" height="50" fill="#142F46"/>
+<rect x="1525" y="1932" width="200" height="50" fill="#394565"/>
+<rect x="375" y="1982" width="250" height="50" fill="#142F46"/>
+<rect x="625" y="1982" width="250" height="50" fill="#287979"/>
+<rect x="875" y="1982" width="300" height="50" fill="#142F46"/>
+<rect x="1175" y="1982" width="150" height="50" fill="#186374"/>
+<rect x="1325" y="1982" width="250" height="50" fill="#142F46"/>
+<rect x="1575" y="1982" width="100" height="50" fill="#394565"/>
+<rect x="1675" y="1982" width="50" height="50" fill="#142F46"/>
+<rect x="375" y="2032" width="200" height="50" fill="#142F46"/>
+<rect x="575" y="2032" width="350" height="50" fill="#287979"/>
+<rect x="925" y="2032" width="200" height="50" fill="#142F46"/>
+<rect x="1125" y="2032" width="250" height="50" fill="#186374"/>
+<rect x="1375" y="2032" width="350" height="50" fill="#142F46"/>
+<rect x="375" y="2082" width="350" height="50" fill="#142F46"/>
+<rect x="725" y="2082" width="50" height="50" fill="#287979"/>
+<rect x="775" y="2082" width="350" height="50" fill="#142F46"/>
+<rect x="1125" y="2082" width="250" height="50" fill="#186374"/>
+<rect x="1375" y="2082" width="350" height="50" fill="#142F46"/>
+<rect x="375" y="2132" width="350" height="50" fill="#142F46"/>
+<rect x="725" y="2132" width="50" height="50" fill="#287979"/>
+<rect x="775" y="2132" width="300" height="50" fill="#142F46"/>
+<rect x="1075" y="2132" width="350" height="50" fill="#186374"/>
+<rect x="1425" y="2132" width="300" height="50" fill="#142F46"/>
+<rect x="375" y="2182" width="350" height="50" fill="#142F46"/>
+<rect x="725" y="2182" width="50" height="50" fill="#287979"/>
+<rect x="775" y="2182" width="450" height="50" fill="#142F46"/>
+<rect x="1225" y="2182" width="50" height="50" fill="#186374"/>
+<rect x="1275" y="2182" width="450" height="50" fill="#142F46"/>
+</g>
+<path d="M375 432L375 2232" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M375 432L375 2232" stroke="#142F38" stroke-width="3.6"/>
+<path d="M425 432L425 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M475 432L475 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M525 432L525 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M575 432L575 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M625 432L625 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M675 432L675 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M725 432L725 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M775 432L775 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M825 432L825 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M875 432L875 2232" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M875 432L875 2232" stroke="#142F38" stroke-width="3.6"/>
+<path d="M925 432L925 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M975 432L975 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1025 432L1025 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1075 432L1075 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1125 432L1125 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1175 432L1175 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1225 432L1225 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1275 432L1275 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1325 432L1325 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1375 432L1375 2232" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M1375 432L1375 2232" stroke="#142F38" stroke-width="3.6"/>
+<path d="M1425 432L1425 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1475 432L1475 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1525 432L1525 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1575 432L1575 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1625 432L1625 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1675 432L1675 2232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M1725 432L1725 2232" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M1725 432L1725 2232" stroke="#142F38" stroke-width="3.6"/>
+<text x="400" y="412" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">1</text>
+<text x="400" y="2273" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">1</text>
+<text x="600" y="412" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">5</text>
+<text x="600" y="2273" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">5</text>
+<text x="850" y="412" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">10</text>
+<text x="850" y="2273" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">10</text>
+<text x="1100" y="412" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">15</text>
+<text x="1100" y="2273" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">15</text>
+<text x="1350" y="412" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">20</text>
+<text x="1350" y="2273" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">20</text>
+<text x="1700" y="412" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">27</text>
+<text x="1700" y="2273" fill="#142F38" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">27</text>
+<path d="M375 432L1725 432" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M375 432L1725 432" stroke="#142F38" stroke-width="3.6"/>
+<path d="M375 482L1725 482" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 532L1725 532" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 582L1725 582" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 632L1725 632" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M375 632L1725 632" stroke="#142F38" stroke-width="3.6"/>
+<path d="M375 682L1725 682" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 732L1725 732" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 782L1725 782" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 832L1725 832" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 882L1725 882" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 932L1725 932" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 982L1725 982" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1032L1725 1032" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1082L1725 1082" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1132L1725 1132" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M375 1132L1725 1132" stroke="#142F38" stroke-width="3.6"/>
+<path d="M375 1182L1725 1182" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1232L1725 1232" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1282L1725 1282" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1332L1725 1332" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1382L1725 1382" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1432L1725 1432" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1482L1725 1482" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1532L1725 1532" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1582L1725 1582" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1632L1725 1632" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M375 1632L1725 1632" stroke="#142F38" stroke-width="3.6"/>
+<path d="M375 1682L1725 1682" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1732L1725 1732" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1782L1725 1782" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1832L1725 1832" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1882L1725 1882" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1932L1725 1932" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 1982L1725 1982" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 2032L1725 2032" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 2082L1725 2082" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 2132L1725 2132" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M375 2132L1725 2132" stroke="#142F38" stroke-width="3.6"/>
+<path d="M375 2182L1725 2182" stroke="#87989C" stroke-width="1.3"/>
+<path d="M375 2232L1725 2232" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M375 2232L1725 2232" stroke="#142F38" stroke-width="3.6"/>
+<text x="356" y="467" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">37</text>
+<text x="1744" y="467" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">37</text>
+<text x="356" y="617" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">40</text>
+<text x="1744" y="617" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">40</text>
+<text x="356" y="867" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">45</text>
+<text x="1744" y="867" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">45</text>
+<text x="356" y="1117" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">50</text>
+<text x="1744" y="1117" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">50</text>
+<text x="356" y="1367" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">55</text>
+<text x="1744" y="1367" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">55</text>
+<text x="356" y="1617" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">60</text>
+<text x="1744" y="1617" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">60</text>
+<text x="356" y="1867" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">65</text>
+<text x="1744" y="1867" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">65</text>
+<text x="356" y="2217" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">72</text>
+<text x="1744" y="2217" fill="#142F38" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">72</text>
+<g class="symbols" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="32">
+<text x="400" y="468" fill="#fff">A</text>
+<text x="450" y="468" fill="#fff">A</text>
+<text x="500" y="468" fill="#fff">A</text>
+<text x="550" y="468" fill="#fff">A</text>
+<text x="600" y="468" fill="#fff">F</text>
+<text x="650" y="468" fill="#fff">F</text>
+<text x="700" y="468" fill="#fff">F</text>
+<text x="750" y="468" fill="#fff">A</text>
+<text x="800" y="468" fill="#fff">A</text>
+<text x="850" y="468" fill="#fff">A</text>
+<text x="900" y="468" fill="#fff">A</text>
+<text x="950" y="468" fill="#000">B</text>
+<text x="1000" y="468" fill="#000">B</text>
+<text x="1050" y="468" fill="#000">B</text>
+<text x="1100" y="468" fill="#000">E</text>
+<text x="1150" y="468" fill="#000">E</text>
+<text x="1200" y="468" fill="#000">E</text>
+<text x="1250" y="468" fill="#000">E</text>
+<text x="1300" y="468" fill="#000">E</text>
+<text x="1350" y="468" fill="#000">E</text>
+<text x="1400" y="468" fill="#000">B</text>
+<text x="1450" y="468" fill="#000">B</text>
+<text x="1500" y="468" fill="#fff">A</text>
+<text x="1550" y="468" fill="#000">B</text>
+<text x="1600" y="468" fill="#000">E</text>
+<text x="1650" y="468" fill="#fff">A</text>
+<text x="1700" y="468" fill="#fff">A</text>
+<text x="400" y="518" fill="#fff">D</text>
+<text x="450" y="518" fill="#fff">D</text>
+<text x="500" y="518" fill="#fff">A</text>
+<text x="550" y="518" fill="#fff">D</text>
+<text x="600" y="518" fill="#fff">F</text>
+<text x="650" y="518" fill="#fff">F</text>
+<text x="700" y="518" fill="#fff">F</text>
+<text x="750" y="518" fill="#fff">A</text>
+<text x="800" y="518" fill="#fff">D</text>
+<text x="850" y="518" fill="#fff">D</text>
+<text x="900" y="518" fill="#fff">A</text>
+<text x="950" y="518" fill="#000">B</text>
+<text x="1000" y="518" fill="#000">B</text>
+<text x="1050" y="518" fill="#000">B</text>
+<text x="1100" y="518" fill="#000">E</text>
+<text x="1150" y="518" fill="#000">E</text>
+<text x="1200" y="518" fill="#000">E</text>
+<text x="1250" y="518" fill="#000">E</text>
+<text x="1300" y="518" fill="#000">E</text>
+<text x="1350" y="518" fill="#000">E</text>
+<text x="1400" y="518" fill="#000">B</text>
+<text x="1450" y="518" fill="#000">B</text>
+<text x="1500" y="518" fill="#fff">A</text>
+<text x="1550" y="518" fill="#000">B</text>
+<text x="1600" y="518" fill="#000">E</text>
+<text x="1650" y="518" fill="#fff">A</text>
+<text x="1700" y="518" fill="#fff">A</text>
+<text x="400" y="568" fill="#fff">D</text>
+<text x="450" y="568" fill="#fff">D</text>
+<text x="500" y="568" fill="#fff">A</text>
+<text x="550" y="568" fill="#fff">D</text>
+<text x="600" y="568" fill="#fff">F</text>
+<text x="650" y="568" fill="#fff">F</text>
+<text x="700" y="568" fill="#fff">F</text>
+<text x="750" y="568" fill="#fff">A</text>
+<text x="800" y="568" fill="#fff">D</text>
+<text x="850" y="568" fill="#fff">D</text>
+<text x="900" y="568" fill="#fff">D</text>
+<text x="950" y="568" fill="#fff">D</text>
+<text x="1000" y="568" fill="#fff">D</text>
+<text x="1050" y="568" fill="#000">B</text>
+<text x="1100" y="568" fill="#000">E</text>
+<text x="1150" y="568" fill="#000">E</text>
+<text x="1200" y="568" fill="#000">E</text>
+<text x="1250" y="568" fill="#000">E</text>
+<text x="1300" y="568" fill="#000">E</text>
+<text x="1350" y="568" fill="#000">E</text>
+<text x="1400" y="568" fill="#000">B</text>
+<text x="1450" y="568" fill="#000">B</text>
+<text x="1500" y="568" fill="#000">B</text>
+<text x="1550" y="568" fill="#000">B</text>
+<text x="1600" y="568" fill="#000">E</text>
+<text x="1650" y="568" fill="#fff">A</text>
+<text x="1700" y="568" fill="#fff">A</text>
+<text x="400" y="618" fill="#fff">D</text>
+<text x="450" y="618" fill="#fff">D</text>
+<text x="500" y="618" fill="#fff">A</text>
+<text x="550" y="618" fill="#fff">F</text>
+<text x="600" y="618" fill="#fff">F</text>
+<text x="650" y="618" fill="#fff">F</text>
+<text x="700" y="618" fill="#fff">F</text>
+<text x="750" y="618" fill="#fff">F</text>
+<text x="800" y="618" fill="#fff">D</text>
+<text x="850" y="618" fill="#fff">D</text>
+<text x="900" y="618" fill="#fff">D</text>
+<text x="950" y="618" fill="#fff">D</text>
+<text x="1000" y="618" fill="#fff">D</text>
+<text x="1050" y="618" fill="#000">J</text>
+<text x="1100" y="618" fill="#000">J</text>
+<text x="1150" y="618" fill="#000">J</text>
+<text x="1200" y="618" fill="#000">J</text>
+<text x="1250" y="618" fill="#000">J</text>
+<text x="1300" y="618" fill="#000">J</text>
+<text x="1350" y="618" fill="#000">J</text>
+<text x="1400" y="618" fill="#000">J</text>
+<text x="1450" y="618" fill="#000">J</text>
+<text x="1500" y="618" fill="#fff">D</text>
+<text x="1550" y="618" fill="#fff">D</text>
+<text x="1600" y="618" fill="#fff">A</text>
+<text x="1650" y="618" fill="#fff">A</text>
+<text x="1700" y="618" fill="#fff">A</text>
+<text x="400" y="668" fill="#fff">D</text>
+<text x="450" y="668" fill="#fff">D</text>
+<text x="500" y="668" fill="#fff">A</text>
+<text x="550" y="668" fill="#fff">F</text>
+<text x="600" y="668" fill="#fff">F</text>
+<text x="650" y="668" fill="#fff">F</text>
+<text x="700" y="668" fill="#fff">F</text>
+<text x="750" y="668" fill="#fff">F</text>
+<text x="800" y="668" fill="#fff">D</text>
+<text x="850" y="668" fill="#fff">D</text>
+<text x="900" y="668" fill="#fff">D</text>
+<text x="950" y="668" fill="#fff">D</text>
+<text x="1000" y="668" fill="#000">J</text>
+<text x="1050" y="668" fill="#000">J</text>
+<text x="1100" y="668" fill="#000">J</text>
+<text x="1150" y="668" fill="#000">J</text>
+<text x="1200" y="668" fill="#000">J</text>
+<text x="1250" y="668" fill="#000">J</text>
+<text x="1300" y="668" fill="#000">J</text>
+<text x="1350" y="668" fill="#000">J</text>
+<text x="1400" y="668" fill="#000">J</text>
+<text x="1450" y="668" fill="#000">J</text>
+<text x="1500" y="668" fill="#000">J</text>
+<text x="1550" y="668" fill="#fff">D</text>
+<text x="1600" y="668" fill="#fff">D</text>
+<text x="1650" y="668" fill="#fff">D</text>
+<text x="1700" y="668" fill="#fff">A</text>
+<text x="400" y="718" fill="#fff">D</text>
+<text x="450" y="718" fill="#fff">D</text>
+<text x="500" y="718" fill="#fff">F</text>
+<text x="550" y="718" fill="#fff">F</text>
+<text x="600" y="718" fill="#fff">F</text>
+<text x="650" y="718" fill="#fff">F</text>
+<text x="700" y="718" fill="#fff">F</text>
+<text x="750" y="718" fill="#fff">F</text>
+<text x="800" y="718" fill="#fff">F</text>
+<text x="850" y="718" fill="#fff">D</text>
+<text x="900" y="718" fill="#fff">D</text>
+<text x="950" y="718" fill="#000">J</text>
+<text x="1000" y="718" fill="#000">J</text>
+<text x="1050" y="718" fill="#000">J</text>
+<text x="1100" y="718" fill="#000">J</text>
+<text x="1150" y="718" fill="#000">J</text>
+<text x="1200" y="718" fill="#000">J</text>
+<text x="1250" y="718" fill="#000">J</text>
+<text x="1300" y="718" fill="#000">J</text>
+<text x="1350" y="718" fill="#000">J</text>
+<text x="1400" y="718" fill="#000">J</text>
+<text x="1450" y="718" fill="#000">J</text>
+<text x="1500" y="718" fill="#000">J</text>
+<text x="1550" y="718" fill="#000">J</text>
+<text x="1600" y="718" fill="#000">J</text>
+<text x="1650" y="718" fill="#fff">D</text>
+<text x="1700" y="718" fill="#fff">D</text>
+<text x="400" y="768" fill="#fff">D</text>
+<text x="450" y="768" fill="#fff">D</text>
+<text x="500" y="768" fill="#fff">A</text>
+<text x="550" y="768" fill="#fff">D</text>
+<text x="600" y="768" fill="#fff">D</text>
+<text x="650" y="768" fill="#fff">F</text>
+<text x="700" y="768" fill="#fff">D</text>
+<text x="750" y="768" fill="#fff">D</text>
+<text x="800" y="768" fill="#fff">D</text>
+<text x="850" y="768" fill="#fff">D</text>
+<text x="900" y="768" fill="#000">J</text>
+<text x="950" y="768" fill="#000">J</text>
+<text x="1000" y="768" fill="#000">J</text>
+<text x="1050" y="768" fill="#000">J</text>
+<text x="1100" y="768" fill="#000">J</text>
+<text x="1150" y="768" fill="#000">J</text>
+<text x="1200" y="768" fill="#000">J</text>
+<text x="1250" y="768" fill="#000">J</text>
+<text x="1300" y="768" fill="#fff">D</text>
+<text x="1350" y="768" fill="#fff">D</text>
+<text x="1400" y="768" fill="#fff">D</text>
+<text x="1450" y="768" fill="#fff">D</text>
+<text x="1500" y="768" fill="#fff">D</text>
+<text x="1550" y="768" fill="#fff">D</text>
+<text x="1600" y="768" fill="#fff">D</text>
+<text x="1650" y="768" fill="#fff">D</text>
+<text x="1700" y="768" fill="#fff">D</text>
+<text x="400" y="818" fill="#fff">D</text>
+<text x="450" y="818" fill="#fff">D</text>
+<text x="500" y="818" fill="#fff">D</text>
+<text x="550" y="818" fill="#fff">D</text>
+<text x="600" y="818" fill="#fff">D</text>
+<text x="650" y="818" fill="#fff">F</text>
+<text x="700" y="818" fill="#fff">D</text>
+<text x="750" y="818" fill="#fff">D</text>
+<text x="800" y="818" fill="#fff">D</text>
+<text x="850" y="818" fill="#000">J</text>
+<text x="900" y="818" fill="#fff">D</text>
+<text x="950" y="818" fill="#fff">D</text>
+<text x="1000" y="818" fill="#fff">A</text>
+<text x="1050" y="818" fill="#fff">A</text>
+<text x="1100" y="818" fill="#fff">A</text>
+<text x="1150" y="818" fill="#fff">A</text>
+<text x="1200" y="818" fill="#fff">A</text>
+<text x="1250" y="818" fill="#fff">A</text>
+<text x="1300" y="818" fill="#fff">A</text>
+<text x="1350" y="818" fill="#fff">A</text>
+<text x="1400" y="818" fill="#fff">A</text>
+<text x="1450" y="818" fill="#fff">A</text>
+<text x="1500" y="818" fill="#fff">A</text>
+<text x="1550" y="818" fill="#fff">A</text>
+<text x="1600" y="818" fill="#fff">D</text>
+<text x="1650" y="818" fill="#fff">A</text>
+<text x="1700" y="818" fill="#fff">A</text>
+<text x="400" y="868" fill="#fff">D</text>
+<text x="450" y="868" fill="#fff">D</text>
+<text x="500" y="868" fill="#fff">D</text>
+<text x="550" y="868" fill="#fff">D</text>
+<text x="600" y="868" fill="#fff">D</text>
+<text x="650" y="868" fill="#fff">F</text>
+<text x="700" y="868" fill="#fff">D</text>
+<text x="750" y="868" fill="#fff">D</text>
+<text x="800" y="868" fill="#fff">D</text>
+<text x="850" y="868" fill="#fff">A</text>
+<text x="900" y="868" fill="#fff">A</text>
+<text x="950" y="868" fill="#fff">A</text>
+<text x="1000" y="868" fill="#fff">A</text>
+<text x="1050" y="868" fill="#fff">A</text>
+<text x="1100" y="868" fill="#fff">A</text>
+<text x="1150" y="868" fill="#fff">A</text>
+<text x="1200" y="868" fill="#fff">A</text>
+<text x="1250" y="868" fill="#fff">A</text>
+<text x="1300" y="868" fill="#fff">A</text>
+<text x="1350" y="868" fill="#fff">A</text>
+<text x="1400" y="868" fill="#fff">A</text>
+<text x="1450" y="868" fill="#fff">A</text>
+<text x="1500" y="868" fill="#fff">A</text>
+<text x="1550" y="868" fill="#fff">A</text>
+<text x="1600" y="868" fill="#fff">A</text>
+<text x="1650" y="868" fill="#fff">A</text>
+<text x="1700" y="868" fill="#fff">A</text>
+<text x="400" y="918" fill="#fff">D</text>
+<text x="450" y="918" fill="#fff">A</text>
+<text x="500" y="918" fill="#fff">A</text>
+<text x="550" y="918" fill="#fff">A</text>
+<text x="600" y="918" fill="#fff">A</text>
+<text x="650" y="918" fill="#fff">F</text>
+<text x="700" y="918" fill="#fff">A</text>
+<text x="750" y="918" fill="#fff">A</text>
+<text x="800" y="918" fill="#fff">A</text>
+<text x="850" y="918" fill="#fff">A</text>
+<text x="900" y="918" fill="#fff">A</text>
+<text x="950" y="918" fill="#fff">A</text>
+<text x="1000" y="918" fill="#fff">A</text>
+<text x="1050" y="918" fill="#fff">A</text>
+<text x="1100" y="918" fill="#fff">A</text>
+<text x="1150" y="918" fill="#fff">A</text>
+<text x="1200" y="918" fill="#fff">A</text>
+<text x="1250" y="918" fill="#fff">A</text>
+<text x="1300" y="918" fill="#fff">A</text>
+<text x="1350" y="918" fill="#fff">A</text>
+<text x="1400" y="918" fill="#fff">A</text>
+<text x="1450" y="918" fill="#fff">A</text>
+<text x="1500" y="918" fill="#fff">A</text>
+<text x="1550" y="918" fill="#fff">A</text>
+<text x="1600" y="918" fill="#fff">A</text>
+<text x="1650" y="918" fill="#fff">A</text>
+<text x="1700" y="918" fill="#fff">A</text>
+<text x="400" y="968" fill="#fff">A</text>
+<text x="450" y="968" fill="#fff">A</text>
+<text x="500" y="968" fill="#fff">A</text>
+<text x="550" y="968" fill="#fff">A</text>
+<text x="600" y="968" fill="#fff">A</text>
+<text x="650" y="968" fill="#fff">A</text>
+<text x="700" y="968" fill="#fff">A</text>
+<text x="750" y="968" fill="#fff">A</text>
+<text x="800" y="968" fill="#fff">A</text>
+<text x="850" y="968" fill="#fff">A</text>
+<text x="900" y="968" fill="#fff">A</text>
+<text x="950" y="968" fill="#fff">H</text>
+<text x="1000" y="968" fill="#fff">A</text>
+<text x="1050" y="968" fill="#fff">A</text>
+<text x="1100" y="968" fill="#fff">A</text>
+<text x="1150" y="968" fill="#fff">A</text>
+<text x="1200" y="968" fill="#fff">A</text>
+<text x="1250" y="968" fill="#fff">A</text>
+<text x="1300" y="968" fill="#fff">A</text>
+<text x="1350" y="968" fill="#fff">A</text>
+<text x="1400" y="968" fill="#fff">A</text>
+<text x="1450" y="968" fill="#fff">A</text>
+<text x="1500" y="968" fill="#fff">A</text>
+<text x="1550" y="968" fill="#fff">A</text>
+<text x="1600" y="968" fill="#fff">A</text>
+<text x="1650" y="968" fill="#fff">A</text>
+<text x="1700" y="968" fill="#fff">A</text>
+<text x="400" y="1018" fill="#fff">A</text>
+<text x="450" y="1018" fill="#fff">A</text>
+<text x="500" y="1018" fill="#fff">A</text>
+<text x="550" y="1018" fill="#fff">A</text>
+<text x="600" y="1018" fill="#fff">A</text>
+<text x="650" y="1018" fill="#fff">A</text>
+<text x="700" y="1018" fill="#fff">A</text>
+<text x="750" y="1018" fill="#fff">H</text>
+<text x="800" y="1018" fill="#fff">H</text>
+<text x="850" y="1018" fill="#fff">H</text>
+<text x="900" y="1018" fill="#fff">H</text>
+<text x="950" y="1018" fill="#fff">H</text>
+<text x="1000" y="1018" fill="#fff">H</text>
+<text x="1050" y="1018" fill="#fff">H</text>
+<text x="1100" y="1018" fill="#fff">H</text>
+<text x="1150" y="1018" fill="#fff">H</text>
+<text x="1200" y="1018" fill="#fff">H</text>
+<text x="1250" y="1018" fill="#fff">A</text>
+<text x="1300" y="1018" fill="#fff">A</text>
+<text x="1350" y="1018" fill="#fff">A</text>
+<text x="1400" y="1018" fill="#fff">A</text>
+<text x="1450" y="1018" fill="#fff">A</text>
+<text x="1500" y="1018" fill="#fff">A</text>
+<text x="1550" y="1018" fill="#fff">A</text>
+<text x="1600" y="1018" fill="#fff">A</text>
+<text x="1650" y="1018" fill="#fff">A</text>
+<text x="1700" y="1018" fill="#fff">F</text>
+<text x="400" y="1068" fill="#fff">A</text>
+<text x="450" y="1068" fill="#fff">A</text>
+<text x="500" y="1068" fill="#fff">A</text>
+<text x="550" y="1068" fill="#fff">A</text>
+<text x="600" y="1068" fill="#fff">A</text>
+<text x="650" y="1068" fill="#fff">A</text>
+<text x="700" y="1068" fill="#fff">H</text>
+<text x="750" y="1068" fill="#fff">H</text>
+<text x="800" y="1068" fill="#fff">H</text>
+<text x="850" y="1068" fill="#fff">H</text>
+<text x="900" y="1068" fill="#fff">H</text>
+<text x="950" y="1068" fill="#fff">H</text>
+<text x="1000" y="1068" fill="#fff">H</text>
+<text x="1050" y="1068" fill="#fff">H</text>
+<text x="1100" y="1068" fill="#fff">H</text>
+<text x="1150" y="1068" fill="#fff">A</text>
+<text x="1200" y="1068" fill="#fff">A</text>
+<text x="1250" y="1068" fill="#fff">F</text>
+<text x="1300" y="1068" fill="#fff">F</text>
+<text x="1350" y="1068" fill="#fff">F</text>
+<text x="1400" y="1068" fill="#fff">F</text>
+<text x="1450" y="1068" fill="#fff">F</text>
+<text x="1500" y="1068" fill="#fff">F</text>
+<text x="1550" y="1068" fill="#fff">F</text>
+<text x="1600" y="1068" fill="#fff">F</text>
+<text x="1650" y="1068" fill="#fff">F</text>
+<text x="1700" y="1068" fill="#fff">F</text>
+<text x="400" y="1118" fill="#fff">H</text>
+<text x="450" y="1118" fill="#fff">H</text>
+<text x="500" y="1118" fill="#fff">H</text>
+<text x="550" y="1118" fill="#fff">A</text>
+<text x="600" y="1118" fill="#fff">A</text>
+<text x="650" y="1118" fill="#fff">A</text>
+<text x="700" y="1118" fill="#fff">H</text>
+<text x="750" y="1118" fill="#fff">H</text>
+<text x="800" y="1118" fill="#fff">H</text>
+<text x="850" y="1118" fill="#fff">H</text>
+<text x="900" y="1118" fill="#fff">H</text>
+<text x="950" y="1118" fill="#fff">H</text>
+<text x="1000" y="1118" fill="#fff">A</text>
+<text x="1050" y="1118" fill="#fff">A</text>
+<text x="1100" y="1118" fill="#fff">A</text>
+<text x="1150" y="1118" fill="#fff">A</text>
+<text x="1200" y="1118" fill="#fff">F</text>
+<text x="1250" y="1118" fill="#fff">F</text>
+<text x="1300" y="1118" fill="#fff">F</text>
+<text x="1350" y="1118" fill="#fff">F</text>
+<text x="1400" y="1118" fill="#fff">F</text>
+<text x="1450" y="1118" fill="#fff">F</text>
+<text x="1500" y="1118" fill="#fff">F</text>
+<text x="1550" y="1118" fill="#fff">F</text>
+<text x="1600" y="1118" fill="#fff">F</text>
+<text x="1650" y="1118" fill="#fff">F</text>
+<text x="1700" y="1118" fill="#000">K</text>
+<text x="400" y="1168" fill="#fff">H</text>
+<text x="450" y="1168" fill="#fff">H</text>
+<text x="500" y="1168" fill="#fff">H</text>
+<text x="550" y="1168" fill="#fff">A</text>
+<text x="600" y="1168" fill="#fff">A</text>
+<text x="650" y="1168" fill="#fff">A</text>
+<text x="700" y="1168" fill="#fff">H</text>
+<text x="750" y="1168" fill="#fff">H</text>
+<text x="800" y="1168" fill="#fff">H</text>
+<text x="850" y="1168" fill="#fff">H</text>
+<text x="900" y="1168" fill="#fff">A</text>
+<text x="950" y="1168" fill="#fff">A</text>
+<text x="1000" y="1168" fill="#fff">A</text>
+<text x="1050" y="1168" fill="#fff">A</text>
+<text x="1100" y="1168" fill="#fff">A</text>
+<text x="1150" y="1168" fill="#fff">F</text>
+<text x="1200" y="1168" fill="#fff">F</text>
+<text x="1250" y="1168" fill="#fff">F</text>
+<text x="1300" y="1168" fill="#fff">F</text>
+<text x="1350" y="1168" fill="#fff">F</text>
+<text x="1400" y="1168" fill="#fff">F</text>
+<text x="1450" y="1168" fill="#fff">F</text>
+<text x="1500" y="1168" fill="#fff">F</text>
+<text x="1550" y="1168" fill="#fff">F</text>
+<text x="1600" y="1168" fill="#fff">F</text>
+<text x="1650" y="1168" fill="#fff">F</text>
+<text x="1700" y="1168" fill="#fff">F</text>
+<text x="400" y="1218" fill="#fff">H</text>
+<text x="450" y="1218" fill="#fff">H</text>
+<text x="500" y="1218" fill="#fff">A</text>
+<text x="550" y="1218" fill="#fff">A</text>
+<text x="600" y="1218" fill="#fff">A</text>
+<text x="650" y="1218" fill="#fff">A</text>
+<text x="700" y="1218" fill="#fff">A</text>
+<text x="750" y="1218" fill="#fff">H</text>
+<text x="800" y="1218" fill="#fff">A</text>
+<text x="850" y="1218" fill="#fff">A</text>
+<text x="900" y="1218" fill="#fff">A</text>
+<text x="950" y="1218" fill="#fff">A</text>
+<text x="1000" y="1218" fill="#fff">A</text>
+<text x="1050" y="1218" fill="#fff">A</text>
+<text x="1100" y="1218" fill="#fff">F</text>
+<text x="1150" y="1218" fill="#fff">F</text>
+<text x="1200" y="1218" fill="#fff">F</text>
+<text x="1250" y="1218" fill="#fff">F</text>
+<text x="1300" y="1218" fill="#fff">F</text>
+<text x="1350" y="1218" fill="#fff">F</text>
+<text x="1400" y="1218" fill="#fff">F</text>
+<text x="1450" y="1218" fill="#fff">F</text>
+<text x="1500" y="1218" fill="#fff">F</text>
+<text x="1550" y="1218" fill="#fff">F</text>
+<text x="1600" y="1218" fill="#fff">F</text>
+<text x="1650" y="1218" fill="#fff">F</text>
+<text x="1700" y="1218" fill="#fff">F</text>
+<text x="400" y="1268" fill="#fff">H</text>
+<text x="450" y="1268" fill="#fff">A</text>
+<text x="500" y="1268" fill="#fff">A</text>
+<text x="550" y="1268" fill="#fff">A</text>
+<text x="600" y="1268" fill="#fff">A</text>
+<text x="650" y="1268" fill="#fff">A</text>
+<text x="700" y="1268" fill="#fff">A</text>
+<text x="750" y="1268" fill="#fff">A</text>
+<text x="800" y="1268" fill="#fff">A</text>
+<text x="850" y="1268" fill="#fff">A</text>
+<text x="900" y="1268" fill="#fff">A</text>
+<text x="950" y="1268" fill="#fff">A</text>
+<text x="1000" y="1268" fill="#fff">A</text>
+<text x="1050" y="1268" fill="#fff">F</text>
+<text x="1100" y="1268" fill="#fff">F</text>
+<text x="1150" y="1268" fill="#fff">F</text>
+<text x="1200" y="1268" fill="#fff">F</text>
+<text x="1250" y="1268" fill="#fff">F</text>
+<text x="1300" y="1268" fill="#fff">F</text>
+<text x="1350" y="1268" fill="#000">K</text>
+<text x="1400" y="1268" fill="#000">K</text>
+<text x="1450" y="1268" fill="#000">K</text>
+<text x="1500" y="1268" fill="#000">K</text>
+<text x="1550" y="1268" fill="#000">K</text>
+<text x="1600" y="1268" fill="#fff">F</text>
+<text x="1650" y="1268" fill="#fff">F</text>
+<text x="1700" y="1268" fill="#fff">F</text>
+<text x="400" y="1318" fill="#fff">A</text>
+<text x="450" y="1318" fill="#fff">A</text>
+<text x="500" y="1318" fill="#fff">A</text>
+<text x="550" y="1318" fill="#fff">A</text>
+<text x="600" y="1318" fill="#fff">A</text>
+<text x="650" y="1318" fill="#fff">A</text>
+<text x="700" y="1318" fill="#fff">A</text>
+<text x="750" y="1318" fill="#fff">A</text>
+<text x="800" y="1318" fill="#fff">A</text>
+<text x="850" y="1318" fill="#fff">A</text>
+<text x="900" y="1318" fill="#fff">F</text>
+<text x="950" y="1318" fill="#fff">F</text>
+<text x="1000" y="1318" fill="#fff">A</text>
+<text x="1050" y="1318" fill="#fff">F</text>
+<text x="1100" y="1318" fill="#fff">F</text>
+<text x="1150" y="1318" fill="#fff">F</text>
+<text x="1200" y="1318" fill="#fff">F</text>
+<text x="1250" y="1318" fill="#fff">F</text>
+<text x="1300" y="1318" fill="#fff">F</text>
+<text x="1350" y="1318" fill="#fff">F</text>
+<text x="1400" y="1318" fill="#fff">F</text>
+<text x="1450" y="1318" fill="#fff">F</text>
+<text x="1500" y="1318" fill="#fff">F</text>
+<text x="1550" y="1318" fill="#fff">F</text>
+<text x="1600" y="1318" fill="#fff">F</text>
+<text x="1650" y="1318" fill="#fff">F</text>
+<text x="1700" y="1318" fill="#fff">D</text>
+<text x="400" y="1368" fill="#fff">A</text>
+<text x="450" y="1368" fill="#fff">A</text>
+<text x="500" y="1368" fill="#fff">A</text>
+<text x="550" y="1368" fill="#fff">A</text>
+<text x="600" y="1368" fill="#fff">A</text>
+<text x="650" y="1368" fill="#fff">A</text>
+<text x="700" y="1368" fill="#fff">A</text>
+<text x="750" y="1368" fill="#fff">H</text>
+<text x="800" y="1368" fill="#fff">F</text>
+<text x="850" y="1368" fill="#fff">F</text>
+<text x="900" y="1368" fill="#fff">F</text>
+<text x="950" y="1368" fill="#fff">A</text>
+<text x="1000" y="1368" fill="#fff">A</text>
+<text x="1050" y="1368" fill="#fff">A</text>
+<text x="1100" y="1368" fill="#fff">F</text>
+<text x="1150" y="1368" fill="#fff">F</text>
+<text x="1200" y="1368" fill="#fff">F</text>
+<text x="1250" y="1368" fill="#fff">F</text>
+<text x="1300" y="1368" fill="#fff">F</text>
+<text x="1350" y="1368" fill="#fff">F</text>
+<text x="1400" y="1368" fill="#fff">F</text>
+<text x="1450" y="1368" fill="#fff">F</text>
+<text x="1500" y="1368" fill="#fff">F</text>
+<text x="1550" y="1368" fill="#fff">F</text>
+<text x="1600" y="1368" fill="#fff">F</text>
+<text x="1650" y="1368" fill="#fff">F</text>
+<text x="1700" y="1368" fill="#fff">F</text>
+<text x="400" y="1418" fill="#fff">F</text>
+<text x="450" y="1418" fill="#fff">A</text>
+<text x="500" y="1418" fill="#fff">A</text>
+<text x="550" y="1418" fill="#fff">A</text>
+<text x="600" y="1418" fill="#fff">A</text>
+<text x="650" y="1418" fill="#fff">A</text>
+<text x="700" y="1418" fill="#fff">A</text>
+<text x="750" y="1418" fill="#fff">A</text>
+<text x="800" y="1418" fill="#fff">H</text>
+<text x="850" y="1418" fill="#fff">H</text>
+<text x="900" y="1418" fill="#fff">F</text>
+<text x="950" y="1418" fill="#fff">A</text>
+<text x="1000" y="1418" fill="#fff">A</text>
+<text x="1050" y="1418" fill="#fff">A</text>
+<text x="1100" y="1418" fill="#fff">F</text>
+<text x="1150" y="1418" fill="#fff">F</text>
+<text x="1200" y="1418" fill="#fff">F</text>
+<text x="1250" y="1418" fill="#fff">F</text>
+<text x="1300" y="1418" fill="#fff">F</text>
+<text x="1350" y="1418" fill="#fff">F</text>
+<text x="1400" y="1418" fill="#fff">F</text>
+<text x="1450" y="1418" fill="#fff">F</text>
+<text x="1500" y="1418" fill="#fff">F</text>
+<text x="1550" y="1418" fill="#fff">F</text>
+<text x="1600" y="1418" fill="#fff">F</text>
+<text x="1650" y="1418" fill="#fff">F</text>
+<text x="1700" y="1418" fill="#fff">F</text>
+<text x="400" y="1468" fill="#fff">F</text>
+<text x="450" y="1468" fill="#fff">A</text>
+<text x="500" y="1468" fill="#fff">A</text>
+<text x="550" y="1468" fill="#fff">A</text>
+<text x="600" y="1468" fill="#fff">A</text>
+<text x="650" y="1468" fill="#fff">A</text>
+<text x="700" y="1468" fill="#fff">A</text>
+<text x="750" y="1468" fill="#fff">A</text>
+<text x="800" y="1468" fill="#fff">H</text>
+<text x="850" y="1468" fill="#fff">H</text>
+<text x="900" y="1468" fill="#fff">H</text>
+<text x="950" y="1468" fill="#fff">A</text>
+<text x="1000" y="1468" fill="#fff">A</text>
+<text x="1050" y="1468" fill="#fff">A</text>
+<text x="1100" y="1468" fill="#fff">H</text>
+<text x="1150" y="1468" fill="#fff">D</text>
+<text x="1200" y="1468" fill="#fff">D</text>
+<text x="1250" y="1468" fill="#fff">D</text>
+<text x="1300" y="1468" fill="#fff">D</text>
+<text x="1350" y="1468" fill="#fff">D</text>
+<text x="1400" y="1468" fill="#fff">D</text>
+<text x="1450" y="1468" fill="#fff">D</text>
+<text x="1500" y="1468" fill="#fff">D</text>
+<text x="1550" y="1468" fill="#fff">D</text>
+<text x="1600" y="1468" fill="#fff">D</text>
+<text x="1650" y="1468" fill="#fff">F</text>
+<text x="1700" y="1468" fill="#fff">F</text>
+<text x="400" y="1518" fill="#fff">F</text>
+<text x="450" y="1518" fill="#fff">H</text>
+<text x="500" y="1518" fill="#fff">A</text>
+<text x="550" y="1518" fill="#fff">A</text>
+<text x="600" y="1518" fill="#fff">A</text>
+<text x="650" y="1518" fill="#fff">A</text>
+<text x="700" y="1518" fill="#fff">A</text>
+<text x="750" y="1518" fill="#fff">D</text>
+<text x="800" y="1518" fill="#fff">H</text>
+<text x="850" y="1518" fill="#fff">H</text>
+<text x="900" y="1518" fill="#fff">H</text>
+<text x="950" y="1518" fill="#fff">A</text>
+<text x="1000" y="1518" fill="#fff">A</text>
+<text x="1050" y="1518" fill="#fff">A</text>
+<text x="1100" y="1518" fill="#fff">H</text>
+<text x="1150" y="1518" fill="#fff">H</text>
+<text x="1200" y="1518" fill="#000">K</text>
+<text x="1250" y="1518" fill="#000">K</text>
+<text x="1300" y="1518" fill="#000">K</text>
+<text x="1350" y="1518" fill="#000">K</text>
+<text x="1400" y="1518" fill="#000">K</text>
+<text x="1450" y="1518" fill="#fff">F</text>
+<text x="1500" y="1518" fill="#fff">F</text>
+<text x="1550" y="1518" fill="#fff">F</text>
+<text x="1600" y="1518" fill="#fff">F</text>
+<text x="1650" y="1518" fill="#fff">F</text>
+<text x="1700" y="1518" fill="#fff">D</text>
+<text x="400" y="1568" fill="#fff">H</text>
+<text x="450" y="1568" fill="#fff">A</text>
+<text x="500" y="1568" fill="#fff">A</text>
+<text x="550" y="1568" fill="#fff">A</text>
+<text x="600" y="1568" fill="#fff">A</text>
+<text x="650" y="1568" fill="#fff">A</text>
+<text x="700" y="1568" fill="#fff">A</text>
+<text x="750" y="1568" fill="#fff">D</text>
+<text x="800" y="1568" fill="#fff">H</text>
+<text x="850" y="1568" fill="#fff">H</text>
+<text x="900" y="1568" fill="#fff">A</text>
+<text x="950" y="1568" fill="#fff">A</text>
+<text x="1000" y="1568" fill="#fff">A</text>
+<text x="1050" y="1568" fill="#fff">A</text>
+<text x="1100" y="1568" fill="#fff">A</text>
+<text x="1150" y="1568" fill="#fff">H</text>
+<text x="1200" y="1568" fill="#fff">H</text>
+<text x="1250" y="1568" fill="#fff">F</text>
+<text x="1300" y="1568" fill="#fff">F</text>
+<text x="1350" y="1568" fill="#fff">F</text>
+<text x="1400" y="1568" fill="#fff">F</text>
+<text x="1450" y="1568" fill="#fff">D</text>
+<text x="1500" y="1568" fill="#fff">D</text>
+<text x="1550" y="1568" fill="#fff">D</text>
+<text x="1600" y="1568" fill="#fff">D</text>
+<text x="1650" y="1568" fill="#fff">D</text>
+<text x="1700" y="1568" fill="#fff">D</text>
+<text x="400" y="1618" fill="#fff">A</text>
+<text x="450" y="1618" fill="#fff">A</text>
+<text x="500" y="1618" fill="#fff">A</text>
+<text x="550" y="1618" fill="#fff">A</text>
+<text x="600" y="1618" fill="#fff">A</text>
+<text x="650" y="1618" fill="#fff">A</text>
+<text x="700" y="1618" fill="#fff">A</text>
+<text x="750" y="1618" fill="#fff">D</text>
+<text x="800" y="1618" fill="#fff">H</text>
+<text x="850" y="1618" fill="#fff">H</text>
+<text x="900" y="1618" fill="#fff">A</text>
+<text x="950" y="1618" fill="#fff">A</text>
+<text x="1000" y="1618" fill="#fff">A</text>
+<text x="1050" y="1618" fill="#fff">A</text>
+<text x="1100" y="1618" fill="#fff">A</text>
+<text x="1150" y="1618" fill="#fff">H</text>
+<text x="1200" y="1618" fill="#fff">H</text>
+<text x="1250" y="1618" fill="#fff">H</text>
+<text x="1300" y="1618" fill="#fff">F</text>
+<text x="1350" y="1618" fill="#fff">F</text>
+<text x="1400" y="1618" fill="#fff">F</text>
+<text x="1450" y="1618" fill="#fff">F</text>
+<text x="1500" y="1618" fill="#fff">F</text>
+<text x="1550" y="1618" fill="#fff">F</text>
+<text x="1600" y="1618" fill="#fff">F</text>
+<text x="1650" y="1618" fill="#fff">F</text>
+<text x="1700" y="1618" fill="#fff">F</text>
+<text x="400" y="1668" fill="#fff">A</text>
+<text x="450" y="1668" fill="#fff">A</text>
+<text x="500" y="1668" fill="#fff">A</text>
+<text x="550" y="1668" fill="#fff">A</text>
+<text x="600" y="1668" fill="#fff">A</text>
+<text x="650" y="1668" fill="#fff">A</text>
+<text x="700" y="1668" fill="#fff">D</text>
+<text x="750" y="1668" fill="#fff">D</text>
+<text x="800" y="1668" fill="#fff">D</text>
+<text x="850" y="1668" fill="#fff">H</text>
+<text x="900" y="1668" fill="#fff">A</text>
+<text x="950" y="1668" fill="#fff">A</text>
+<text x="1000" y="1668" fill="#fff">A</text>
+<text x="1050" y="1668" fill="#fff">A</text>
+<text x="1100" y="1668" fill="#fff">A</text>
+<text x="1150" y="1668" fill="#fff">H</text>
+<text x="1200" y="1668" fill="#fff">H</text>
+<text x="1250" y="1668" fill="#fff">H</text>
+<text x="1300" y="1668" fill="#fff">H</text>
+<text x="1350" y="1668" fill="#fff">F</text>
+<text x="1400" y="1668" fill="#fff">F</text>
+<text x="1450" y="1668" fill="#fff">F</text>
+<text x="1500" y="1668" fill="#000">K</text>
+<text x="1550" y="1668" fill="#000">K</text>
+<text x="1600" y="1668" fill="#000">K</text>
+<text x="1650" y="1668" fill="#000">K</text>
+<text x="1700" y="1668" fill="#fff">F</text>
+<text x="400" y="1718" fill="#fff">A</text>
+<text x="450" y="1718" fill="#fff">A</text>
+<text x="500" y="1718" fill="#fff">A</text>
+<text x="550" y="1718" fill="#fff">A</text>
+<text x="600" y="1718" fill="#fff">A</text>
+<text x="650" y="1718" fill="#fff">A</text>
+<text x="700" y="1718" fill="#fff">D</text>
+<text x="750" y="1718" fill="#fff">D</text>
+<text x="800" y="1718" fill="#fff">D</text>
+<text x="850" y="1718" fill="#fff">A</text>
+<text x="900" y="1718" fill="#fff">A</text>
+<text x="950" y="1718" fill="#fff">A</text>
+<text x="1000" y="1718" fill="#fff">A</text>
+<text x="1050" y="1718" fill="#fff">A</text>
+<text x="1100" y="1718" fill="#fff">A</text>
+<text x="1150" y="1718" fill="#fff">H</text>
+<text x="1200" y="1718" fill="#fff">H</text>
+<text x="1250" y="1718" fill="#fff">H</text>
+<text x="1300" y="1718" fill="#fff">H</text>
+<text x="1350" y="1718" fill="#fff">H</text>
+<text x="1400" y="1718" fill="#fff">H</text>
+<text x="1450" y="1718" fill="#fff">F</text>
+<text x="1500" y="1718" fill="#fff">F</text>
+<text x="1550" y="1718" fill="#fff">F</text>
+<text x="1600" y="1718" fill="#fff">F</text>
+<text x="1650" y="1718" fill="#fff">F</text>
+<text x="1700" y="1718" fill="#fff">F</text>
+<text x="400" y="1768" fill="#fff">A</text>
+<text x="450" y="1768" fill="#fff">A</text>
+<text x="500" y="1768" fill="#fff">A</text>
+<text x="550" y="1768" fill="#fff">A</text>
+<text x="600" y="1768" fill="#fff">A</text>
+<text x="650" y="1768" fill="#fff">A</text>
+<text x="700" y="1768" fill="#fff">D</text>
+<text x="750" y="1768" fill="#fff">D</text>
+<text x="800" y="1768" fill="#fff">D</text>
+<text x="850" y="1768" fill="#fff">A</text>
+<text x="900" y="1768" fill="#fff">A</text>
+<text x="950" y="1768" fill="#fff">A</text>
+<text x="1000" y="1768" fill="#fff">A</text>
+<text x="1050" y="1768" fill="#fff">A</text>
+<text x="1100" y="1768" fill="#fff">A</text>
+<text x="1150" y="1768" fill="#fff">A</text>
+<text x="1200" y="1768" fill="#fff">H</text>
+<text x="1250" y="1768" fill="#fff">F</text>
+<text x="1300" y="1768" fill="#fff">H</text>
+<text x="1350" y="1768" fill="#fff">H</text>
+<text x="1400" y="1768" fill="#fff">H</text>
+<text x="1450" y="1768" fill="#fff">H</text>
+<text x="1500" y="1768" fill="#fff">F</text>
+<text x="1550" y="1768" fill="#fff">F</text>
+<text x="1600" y="1768" fill="#fff">F</text>
+<text x="1650" y="1768" fill="#fff">F</text>
+<text x="1700" y="1768" fill="#fff">F</text>
+<text x="400" y="1818" fill="#fff">A</text>
+<text x="450" y="1818" fill="#fff">A</text>
+<text x="500" y="1818" fill="#fff">A</text>
+<text x="550" y="1818" fill="#fff">A</text>
+<text x="600" y="1818" fill="#fff">A</text>
+<text x="650" y="1818" fill="#fff">A</text>
+<text x="700" y="1818" fill="#fff">D</text>
+<text x="750" y="1818" fill="#fff">D</text>
+<text x="800" y="1818" fill="#fff">D</text>
+<text x="850" y="1818" fill="#fff">A</text>
+<text x="900" y="1818" fill="#fff">A</text>
+<text x="950" y="1818" fill="#fff">A</text>
+<text x="1000" y="1818" fill="#fff">A</text>
+<text x="1050" y="1818" fill="#fff">A</text>
+<text x="1100" y="1818" fill="#fff">A</text>
+<text x="1150" y="1818" fill="#fff">A</text>
+<text x="1200" y="1818" fill="#fff">A</text>
+<text x="1250" y="1818" fill="#fff">F</text>
+<text x="1300" y="1818" fill="#fff">H</text>
+<text x="1350" y="1818" fill="#fff">H</text>
+<text x="1400" y="1818" fill="#fff">H</text>
+<text x="1450" y="1818" fill="#fff">H</text>
+<text x="1500" y="1818" fill="#fff">H</text>
+<text x="1550" y="1818" fill="#fff">F</text>
+<text x="1600" y="1818" fill="#fff">F</text>
+<text x="1650" y="1818" fill="#fff">F</text>
+<text x="1700" y="1818" fill="#fff">F</text>
+<text x="400" y="1868" fill="#fff">A</text>
+<text x="450" y="1868" fill="#fff">A</text>
+<text x="500" y="1868" fill="#fff">A</text>
+<text x="550" y="1868" fill="#fff">A</text>
+<text x="600" y="1868" fill="#fff">A</text>
+<text x="650" y="1868" fill="#fff">D</text>
+<text x="700" y="1868" fill="#fff">D</text>
+<text x="750" y="1868" fill="#fff">D</text>
+<text x="800" y="1868" fill="#fff">D</text>
+<text x="850" y="1868" fill="#fff">D</text>
+<text x="900" y="1868" fill="#fff">A</text>
+<text x="950" y="1868" fill="#fff">A</text>
+<text x="1000" y="1868" fill="#fff">A</text>
+<text x="1050" y="1868" fill="#fff">A</text>
+<text x="1100" y="1868" fill="#fff">A</text>
+<text x="1150" y="1868" fill="#fff">A</text>
+<text x="1200" y="1868" fill="#fff">A</text>
+<text x="1250" y="1868" fill="#fff">F</text>
+<text x="1300" y="1868" fill="#fff">A</text>
+<text x="1350" y="1868" fill="#fff">H</text>
+<text x="1400" y="1868" fill="#fff">H</text>
+<text x="1450" y="1868" fill="#fff">H</text>
+<text x="1500" y="1868" fill="#fff">H</text>
+<text x="1550" y="1868" fill="#fff">H</text>
+<text x="1600" y="1868" fill="#fff">F</text>
+<text x="1650" y="1868" fill="#fff">F</text>
+<text x="1700" y="1868" fill="#fff">F</text>
+<text x="400" y="1918" fill="#fff">A</text>
+<text x="450" y="1918" fill="#fff">A</text>
+<text x="500" y="1918" fill="#fff">A</text>
+<text x="550" y="1918" fill="#fff">A</text>
+<text x="600" y="1918" fill="#fff">A</text>
+<text x="650" y="1918" fill="#fff">D</text>
+<text x="700" y="1918" fill="#fff">D</text>
+<text x="750" y="1918" fill="#fff">D</text>
+<text x="800" y="1918" fill="#fff">D</text>
+<text x="850" y="1918" fill="#fff">D</text>
+<text x="900" y="1918" fill="#fff">A</text>
+<text x="950" y="1918" fill="#fff">A</text>
+<text x="1000" y="1918" fill="#fff">A</text>
+<text x="1050" y="1918" fill="#fff">A</text>
+<text x="1100" y="1918" fill="#fff">A</text>
+<text x="1150" y="1918" fill="#fff">A</text>
+<text x="1200" y="1918" fill="#fff">F</text>
+<text x="1250" y="1918" fill="#fff">F</text>
+<text x="1300" y="1918" fill="#fff">F</text>
+<text x="1350" y="1918" fill="#fff">A</text>
+<text x="1400" y="1918" fill="#fff">A</text>
+<text x="1450" y="1918" fill="#fff">H</text>
+<text x="1500" y="1918" fill="#fff">H</text>
+<text x="1550" y="1918" fill="#fff">H</text>
+<text x="1600" y="1918" fill="#fff">H</text>
+<text x="1650" y="1918" fill="#fff">F</text>
+<text x="1700" y="1918" fill="#fff">F</text>
+<text x="400" y="1968" fill="#fff">A</text>
+<text x="450" y="1968" fill="#fff">A</text>
+<text x="500" y="1968" fill="#fff">A</text>
+<text x="550" y="1968" fill="#fff">A</text>
+<text x="600" y="1968" fill="#fff">A</text>
+<text x="650" y="1968" fill="#fff">D</text>
+<text x="700" y="1968" fill="#fff">D</text>
+<text x="750" y="1968" fill="#fff">D</text>
+<text x="800" y="1968" fill="#fff">D</text>
+<text x="850" y="1968" fill="#fff">D</text>
+<text x="900" y="1968" fill="#fff">A</text>
+<text x="950" y="1968" fill="#fff">A</text>
+<text x="1000" y="1968" fill="#fff">A</text>
+<text x="1050" y="1968" fill="#fff">A</text>
+<text x="1100" y="1968" fill="#fff">A</text>
+<text x="1150" y="1968" fill="#fff">A</text>
+<text x="1200" y="1968" fill="#fff">F</text>
+<text x="1250" y="1968" fill="#fff">F</text>
+<text x="1300" y="1968" fill="#fff">F</text>
+<text x="1350" y="1968" fill="#fff">A</text>
+<text x="1400" y="1968" fill="#fff">A</text>
+<text x="1450" y="1968" fill="#fff">A</text>
+<text x="1500" y="1968" fill="#fff">A</text>
+<text x="1550" y="1968" fill="#fff">H</text>
+<text x="1600" y="1968" fill="#fff">H</text>
+<text x="1650" y="1968" fill="#fff">H</text>
+<text x="1700" y="1968" fill="#fff">H</text>
+<text x="400" y="2018" fill="#fff">A</text>
+<text x="450" y="2018" fill="#fff">A</text>
+<text x="500" y="2018" fill="#fff">A</text>
+<text x="550" y="2018" fill="#fff">A</text>
+<text x="600" y="2018" fill="#fff">A</text>
+<text x="650" y="2018" fill="#fff">D</text>
+<text x="700" y="2018" fill="#fff">D</text>
+<text x="750" y="2018" fill="#fff">D</text>
+<text x="800" y="2018" fill="#fff">D</text>
+<text x="850" y="2018" fill="#fff">D</text>
+<text x="900" y="2018" fill="#fff">A</text>
+<text x="950" y="2018" fill="#fff">A</text>
+<text x="1000" y="2018" fill="#fff">A</text>
+<text x="1050" y="2018" fill="#fff">A</text>
+<text x="1100" y="2018" fill="#fff">A</text>
+<text x="1150" y="2018" fill="#fff">A</text>
+<text x="1200" y="2018" fill="#fff">F</text>
+<text x="1250" y="2018" fill="#fff">F</text>
+<text x="1300" y="2018" fill="#fff">F</text>
+<text x="1350" y="2018" fill="#fff">A</text>
+<text x="1400" y="2018" fill="#fff">A</text>
+<text x="1450" y="2018" fill="#fff">A</text>
+<text x="1500" y="2018" fill="#fff">A</text>
+<text x="1550" y="2018" fill="#fff">A</text>
+<text x="1600" y="2018" fill="#fff">H</text>
+<text x="1650" y="2018" fill="#fff">H</text>
+<text x="1700" y="2018" fill="#fff">A</text>
+<text x="400" y="2068" fill="#fff">A</text>
+<text x="450" y="2068" fill="#fff">A</text>
+<text x="500" y="2068" fill="#fff">A</text>
+<text x="550" y="2068" fill="#fff">A</text>
+<text x="600" y="2068" fill="#fff">D</text>
+<text x="650" y="2068" fill="#fff">D</text>
+<text x="700" y="2068" fill="#fff">D</text>
+<text x="750" y="2068" fill="#fff">D</text>
+<text x="800" y="2068" fill="#fff">D</text>
+<text x="850" y="2068" fill="#fff">D</text>
+<text x="900" y="2068" fill="#fff">D</text>
+<text x="950" y="2068" fill="#fff">A</text>
+<text x="1000" y="2068" fill="#fff">A</text>
+<text x="1050" y="2068" fill="#fff">A</text>
+<text x="1100" y="2068" fill="#fff">A</text>
+<text x="1150" y="2068" fill="#fff">F</text>
+<text x="1200" y="2068" fill="#fff">F</text>
+<text x="1250" y="2068" fill="#fff">F</text>
+<text x="1300" y="2068" fill="#fff">F</text>
+<text x="1350" y="2068" fill="#fff">F</text>
+<text x="1400" y="2068" fill="#fff">A</text>
+<text x="1450" y="2068" fill="#fff">A</text>
+<text x="1500" y="2068" fill="#fff">A</text>
+<text x="1550" y="2068" fill="#fff">A</text>
+<text x="1600" y="2068" fill="#fff">A</text>
+<text x="1650" y="2068" fill="#fff">A</text>
+<text x="1700" y="2068" fill="#fff">A</text>
+<text x="400" y="2118" fill="#fff">A</text>
+<text x="450" y="2118" fill="#fff">A</text>
+<text x="500" y="2118" fill="#fff">A</text>
+<text x="550" y="2118" fill="#fff">A</text>
+<text x="600" y="2118" fill="#fff">A</text>
+<text x="650" y="2118" fill="#fff">A</text>
+<text x="700" y="2118" fill="#fff">A</text>
+<text x="750" y="2118" fill="#fff">D</text>
+<text x="800" y="2118" fill="#fff">A</text>
+<text x="850" y="2118" fill="#fff">A</text>
+<text x="900" y="2118" fill="#fff">A</text>
+<text x="950" y="2118" fill="#fff">A</text>
+<text x="1000" y="2118" fill="#fff">A</text>
+<text x="1050" y="2118" fill="#fff">A</text>
+<text x="1100" y="2118" fill="#fff">A</text>
+<text x="1150" y="2118" fill="#fff">F</text>
+<text x="1200" y="2118" fill="#fff">F</text>
+<text x="1250" y="2118" fill="#fff">F</text>
+<text x="1300" y="2118" fill="#fff">F</text>
+<text x="1350" y="2118" fill="#fff">F</text>
+<text x="1400" y="2118" fill="#fff">A</text>
+<text x="1450" y="2118" fill="#fff">A</text>
+<text x="1500" y="2118" fill="#fff">A</text>
+<text x="1550" y="2118" fill="#fff">A</text>
+<text x="1600" y="2118" fill="#fff">A</text>
+<text x="1650" y="2118" fill="#fff">A</text>
+<text x="1700" y="2118" fill="#fff">A</text>
+<text x="400" y="2168" fill="#fff">A</text>
+<text x="450" y="2168" fill="#fff">A</text>
+<text x="500" y="2168" fill="#fff">A</text>
+<text x="550" y="2168" fill="#fff">A</text>
+<text x="600" y="2168" fill="#fff">A</text>
+<text x="650" y="2168" fill="#fff">A</text>
+<text x="700" y="2168" fill="#fff">A</text>
+<text x="750" y="2168" fill="#fff">D</text>
+<text x="800" y="2168" fill="#fff">A</text>
+<text x="850" y="2168" fill="#fff">A</text>
+<text x="900" y="2168" fill="#fff">A</text>
+<text x="950" y="2168" fill="#fff">A</text>
+<text x="1000" y="2168" fill="#fff">A</text>
+<text x="1050" y="2168" fill="#fff">A</text>
+<text x="1100" y="2168" fill="#fff">F</text>
+<text x="1150" y="2168" fill="#fff">F</text>
+<text x="1200" y="2168" fill="#fff">F</text>
+<text x="1250" y="2168" fill="#fff">F</text>
+<text x="1300" y="2168" fill="#fff">F</text>
+<text x="1350" y="2168" fill="#fff">F</text>
+<text x="1400" y="2168" fill="#fff">F</text>
+<text x="1450" y="2168" fill="#fff">A</text>
+<text x="1500" y="2168" fill="#fff">A</text>
+<text x="1550" y="2168" fill="#fff">A</text>
+<text x="1600" y="2168" fill="#fff">A</text>
+<text x="1650" y="2168" fill="#fff">A</text>
+<text x="1700" y="2168" fill="#fff">A</text>
+<text x="400" y="2218" fill="#fff">A</text>
+<text x="450" y="2218" fill="#fff">A</text>
+<text x="500" y="2218" fill="#fff">A</text>
+<text x="550" y="2218" fill="#fff">A</text>
+<text x="600" y="2218" fill="#fff">A</text>
+<text x="650" y="2218" fill="#fff">A</text>
+<text x="700" y="2218" fill="#fff">A</text>
+<text x="750" y="2218" fill="#fff">D</text>
+<text x="800" y="2218" fill="#fff">A</text>
+<text x="850" y="2218" fill="#fff">A</text>
+<text x="900" y="2218" fill="#fff">A</text>
+<text x="950" y="2218" fill="#fff">A</text>
+<text x="1000" y="2218" fill="#fff">A</text>
+<text x="1050" y="2218" fill="#fff">A</text>
+<text x="1100" y="2218" fill="#fff">A</text>
+<text x="1150" y="2218" fill="#fff">A</text>
+<text x="1200" y="2218" fill="#fff">A</text>
+<text x="1250" y="2218" fill="#fff">F</text>
+<text x="1300" y="2218" fill="#fff">A</text>
+<text x="1350" y="2218" fill="#fff">A</text>
+<text x="1400" y="2218" fill="#fff">A</text>
+<text x="1450" y="2218" fill="#fff">A</text>
+<text x="1500" y="2218" fill="#fff">A</text>
+<text x="1550" y="2218" fill="#fff">A</text>
+<text x="1600" y="2218" fill="#fff">A</text>
+<text x="1650" y="2218" fill="#fff">A</text>
+<text x="1700" y="2218" fill="#fff">A</text>
+</g>
+<text x="125" y="2432" fill="#006856" font-size="29" font-weight="700" text-anchor="start" letter-spacing="2">MATERIALS   /   THIS SHEET</text>
+<text x="1975" y="2432" fill="#142F38" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0">972 CELLS</text>
+<path d="M125 2447L1975 2447" stroke="#9AAEAF" stroke-width="2"/>
+<rect x="125" y="2459" width="42" height="42" fill="#142F46" stroke="#53676C" stroke-width="1.3"/>
+<text x="146" y="2491" fill="#fff" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">A</text>
+<text x="184" y="2491" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#142F46</text>
+<text x="542" y="2491" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">433</text>
+<rect x="587" y="2459" width="42" height="42" fill="#FFA26B" stroke="#53676C" stroke-width="1.3"/>
+<text x="608" y="2491" fill="#000" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">B</text>
+<text x="646" y="2491" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#FFA26B</text>
+<text x="1004" y="2491" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">17</text>
+<rect x="1049" y="2459" width="42" height="42" fill="#287979" stroke="#53676C" stroke-width="1.3"/>
+<text x="1070" y="2491" fill="#fff" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">D</text>
+<text x="1108" y="2491" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#287979</text>
+<text x="1466" y="2491" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">137</text>
+<rect x="1511" y="2459" width="42" height="42" fill="#FFF1CA" stroke="#53676C" stroke-width="1.3"/>
+<text x="1532" y="2491" fill="#000" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">E</text>
+<text x="1570" y="2491" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#FFF1CA</text>
+<text x="1928" y="2491" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">21</text>
+<rect x="125" y="2511" width="42" height="42" fill="#186374" stroke="#53676C" stroke-width="1.3"/>
+<text x="146" y="2543" fill="#fff" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">F</text>
+<text x="184" y="2543" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#186374</text>
+<text x="542" y="2543" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">207</text>
+<rect x="587" y="2511" width="42" height="42" fill="#394565" stroke="#53676C" stroke-width="1.3"/>
+<text x="608" y="2543" fill="#fff" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">H</text>
+<text x="646" y="2543" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#394565</text>
+<text x="1004" y="2543" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">99</text>
+<rect x="1049" y="2511" width="42" height="42" fill="#FFC85E" stroke="#53676C" stroke-width="1.3"/>
+<text x="1070" y="2543" fill="#000" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">J</text>
+<text x="1108" y="2543" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#FFC85E</text>
+<text x="1466" y="2543" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">43</text>
+<rect x="1511" y="2511" width="42" height="42" fill="#7BC0B4" stroke="#53676C" stroke-width="1.3"/>
+<text x="1532" y="2543" fill="#000" font-size="31" font-weight="700" text-anchor="middle" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">K</text>
+<text x="1570" y="2543" fill="#455F65" font-size="31" font-weight="500" text-anchor="start" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">#7BC0B4</text>
+<text x="1928" y="2543" fill="#142F38" font-size="32" font-weight="700" text-anchor="end" letter-spacing="0" font-family="Consolas, 'Liberation Mono', monospace">15</text>
+<path d="M125 2794L1975 2794" stroke="#142F38" stroke-width="3"/>
+<text x="125" y="2848" fill="#455F65" font-size="29" font-weight="700" text-anchor="start" letter-spacing="1">A4   /   100%  •  NO FIT   /   5 mm PER CELL</text>
+<text x="1740" y="2848" fill="#455F65" font-size="29" font-weight="700" text-anchor="end" letter-spacing="0">CHECK 20 mm</text>
+<path d="M1775 2837L1975 2837" stroke="#142F38" stroke-width="3"/>
+<path d="M1775 2823L1775 2851" stroke="#142F38" stroke-width="3"/>
+<path d="M1825 2829L1825 2845" stroke="#142F38" stroke-width="3"/>
+<path d="M1875 2829L1875 2845" stroke="#142F38" stroke-width="3"/>
+<path d="M1925 2829L1925 2845" stroke="#142F38" stroke-width="3"/>
+<path d="M1975 2823L1975 2851" stroke="#142F38" stroke-width="3"/>
+</svg>

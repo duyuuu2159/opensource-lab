@@ -1,12 +1,32 @@
 # OpenSourceLab
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md)　·　[35 standard-library tools](#start-here)　·　[All projects](https://github.com/duyuuu2159/duyuuu2159/blob/main/PROJECTS.md)
 
-An open-source monorepo of 35 independent Python command-line tools. Runtime code uses only the Python standard library. Every project has its own package, documentation, tests, and MIT license.
+48 Python packages, each with its own tests, guide and license. Pick a package and run its commands from that directory.
+
+## 13 specialist tools
+
+- [cachelift](kits/cachelift/README.md) — Preview Windows developer cache moves, verify copies and keep a rollback option.
+- [captionforge](kits/captionforge/README.md) — Two-anchor subtitle timing correction with readability checks and exportable reports.
+- [envledger](kits/envledger/README.md) — Reproducible environment fingerprinting for CI, bug reports, and drift audits.
+- [faircoil](kits/faircoil/README.md) — Fair multi-round seating plans that minimize repeat pairings and export route cards.
+- [kerfwise](kits/kerfwise/README.md) — Plan one-dimensional cuts with kerf loss and reusable offcuts.
+- [logweave](kits/logweave/README.md) — Align and merge text, JSONL, and gzip logs across clock offsets.
+- [marginmap](kits/marginmap/README.md) — Proofread book indexes against source pages and surface ambiguous aliases.
+- [repometer](kits/repometer/README.md) — Git size budgets and snapshot reports that explain what made a repository heavier.
+- [ridgeprint](kits/ridgeprint/README.md) — Create elevation-aware route posters from GPX tracks with distance-based cropping.
+- [sheetstitch](kits/sheetstitch/README.md) — Reconcile CSV and TSV tables with source-row traceability.
+- [shoalpack](kits/shoalpack/README.md) — Bundle multiple repositories into a checksum-verified source archive with bilingual indexes.
+- [takeboard](kits/takeboard/README.md) — Reschedule a live run-of-show after overruns and find the latest safe cut point.
+- [tileloom](kits/tileloom/README.md) — Turn images into tiled cross-stitch or fuse-bead charts with symbols and supply estimates.
+
+For these 13 suites use Python 3.12+, Git and Pillow 10.4+ (TileLoom). Run **python -B scripts/test_kits.py** at the root. Nested workflows are historical; see [origins and revisions](kits/sources.json).
 
 ## Featured: Fieldloom
 
 [Fieldloom](fieldloom/README.md) turns reproducible JSON recipes into RGB PNG artwork and standalone SVG streamline posters. Explore its [gallery](fieldloom/README.md#gallery) and [example recipes](fieldloom/examples/).
+
+<a name="start-here"></a>
 
 ## Projects
 
@@ -50,9 +70,9 @@ An open-source monorepo of 35 independent Python command-line tools. Runtime cod
 
 ## Requirements
 
-The full test runner uses Python 3.11 or newer; individual projects declare their own `requires-python` floor. Runtime dependencies are standard-library-only.
+The standard-library test runner uses Python 3.11 or newer; individual projects declare their own `requires-python` floor. The original 35 tools use the standard library. The 13 kits above have their own requirements.
 
-## Run the full test suite
+## Test the 35 standard-library tools
 
 From the OpenSourceLab repository root:
 
@@ -66,7 +86,7 @@ To run one project's tests, enter that project's directory and run:
 python -B -m unittest discover -s tests -v
 ```
 
-Each project README documents its commands, input/output format, and boundaries. GitHub Actions tests Python 3.11 through 3.14 on pushes and pull requests. Read the [contribution guide](CONTRIBUTING.md) before sending a patch.
+Each project README documents its commands, input/output format, and boundaries. GitHub Actions tests these 35 tools on Python 3.11 through 3.14 on pushes and pull requests. Read the [contribution guide](CONTRIBUTING.md) before sending a patch.
 
 ## Documentation languages
 
@@ -75,3 +95,7 @@ Every project has an English `README.md` and a Simplified Chinese `README.zh-CN.
 ## License
 
 MIT; see [LICENSE](LICENSE).
+
+---
+
+Explore next　·　[Kerfwise](https://github.com/duyuuu2159/opensource-lab/tree/main/kits/kerfwise) — Cut plans

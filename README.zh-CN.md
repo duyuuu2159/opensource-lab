@@ -1,12 +1,32 @@
 # OpenSourceLab
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md)　·　[35 个标准库工具](#start-here)　·　[作品目录](https://github.com/duyuuu2159/duyuuu2159/blob/main/PROJECTS.zh-CN.md)
 
-包含 35 个独立 Python 命令行工具的开源单仓库。运行代码仅使用 Python 标准库；每个项目都带有独立软件包、文档、测试与 MIT 协议文件。
+48 个 Python 工具，各自保留文档、测试与许可。只用其中一个时，进入它的目录，按说明单独运行即可。
+
+## 13 个专项工具
+
+- [cachelift](kits/cachelift/README.zh-CN.md) — 预览 Windows 开发缓存的跨盘迁移，校验副本并保留回滚选项。
+- [captionforge](kits/captionforge/README.zh-CN.md) — 用双锚点校准字幕时间轴，检查阅读速度并导出报告。
+- [envledger](kits/envledger/README.zh-CN.md) — 为 CI、问题报告和环境漂移审计生成可复现指纹。
+- [faircoil](kits/faircoil/README.zh-CN.md) — 生成公平的多轮分组，减少重复搭档并导出路线卡。
+- [kerfwise](kits/kerfwise/README.zh-CN.md) — 规划带锯缝损耗的一维切割，并复用剩料。
+- [logweave](kits/logweave/README.zh-CN.md) — 按时钟偏移对齐并合并文本、JSONL 与 gzip 日志。
+- [marginmap](kits/marginmap/README.zh-CN.md) — 对照源页校对书籍索引，找出含糊的别名。
+- [repometer](kits/repometer/README.zh-CN.md) — 设定 Git 体积预算，并用快照报告解释仓库膨胀来源。
+- [ridgeprint](kits/ridgeprint/README.zh-CN.md) — 从 GPX 轨迹制作顾及海拔、按距离裁切的路线海报。
+- [sheetstitch](kits/sheetstitch/README.zh-CN.md) — 对账 CSV 与 TSV 表格，并追溯到源数据行。
+- [shoalpack](kits/shoalpack/README.zh-CN.md) — 把多个仓库打包为源码合集，生成双语目录和文件校验清单。
+- [takeboard](kits/takeboard/README.zh-CN.md) — 现场超时后重排流程，找出最晚且安全的删减点。
+- [tileloom](kits/tileloom/README.zh-CN.md) — 将图片转成十字绣或拼豆图表，并估算材料用量。
+
+这 13 个工具的统一测试需要 Python 3.12+、Git 和 Pillow 10.4+（TileLoom）。在根目录运行 **python -B scripts/test_kits.py**。子目录原有工作流不单独运行，见[来源与版本](kits/sources.json)。
 
 ## 重点项目：Fieldloom
 
 [Fieldloom](fieldloom/README.zh-CN.md) 将可复现的 JSON 配方转为 RGB PNG 生成艺术图像与独立 SVG 流线海报。浏览[项目画廊](fieldloom/README.md#gallery)和[示例配方](fieldloom/examples/)，即可开始创作。
+
+<a name="start-here"></a>
 
 ## 项目列表
 
@@ -50,9 +70,9 @@
 
 ## 环境要求
 
-运行全仓测试需要 Python 3.11 或更新版本；各项目在自己的 `pyproject.toml` 中声明最低 Python 版本。运行时均无第三方依赖。
+运行标准库工具测试需要 Python 3.11 或更新版本；各项目在自己的 `pyproject.toml` 中声明最低 Python 版本。原有 35 个工具只依赖标准库，新增的 13 个工具见上方环境说明。
 
-## 运行全部测试
+## 测试 35 个标准库工具
 
 在 OpenSourceLab 仓库根目录执行：
 
@@ -66,7 +86,7 @@ python -B scripts/test_all.py
 python -B -m unittest discover -s tests -v
 ```
 
-各项目 README 记录命令、输入输出格式与支持边界。每次 push 和 pull request 都会由 GitHub Actions 测试 Python 3.11 至 3.14。提交补丁前可阅读[贡献指南](CONTRIBUTING.zh-CN.md)。
+各项目 README 记录命令、输入输出格式与支持边界。这 35 个工具通过 GitHub Actions 测试 Python 3.11 至 3.14。提交补丁前可阅读[贡献指南](CONTRIBUTING.zh-CN.md)。
 
 ## 文档语言
 
@@ -75,3 +95,7 @@ python -B -m unittest discover -s tests -v
 ## 开源协议
 
 采用 MIT 协议，详见 [LICENSE](LICENSE)。
+
+---
+
+接着逛　·　[Kerfwise](https://github.com/duyuuu2159/opensource-lab/tree/main/kits/kerfwise) — 线性排料

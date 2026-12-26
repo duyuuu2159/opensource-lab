@@ -1,0 +1,14 @@
+{
+  "name": "Exact search beats greedy",
+  "unit": "in",
+  "kerf": 0,
+  "save_at": 1,
+  "stock": [{"id": "S", "profile": "Pine", "length": 10, "qty": 3}],
+  "parts": [
+    {"id": "A", "profile": "Pine", "length": 7, "qty": 1},
+    {"id": "B", "profile": "Pine", "length": 6, "qty": 1},
+    {"id": "C", "profile": "Pine", "length": 5, "qty": 1},
+    {"id": "D", "profile": "Pine", "length": 3, "qty": 2},
+    {"id": "E", "profile": "Pine", "length": 2, "qty": 3}
+  ]
+}

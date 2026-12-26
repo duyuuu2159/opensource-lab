@@ -1,0 +1,20 @@
+{
+  "name": "木作工坊 · 画框与标签架",
+  "unit": "mm",
+  "kerf": "2.8",
+  "trim_start": "5.5",
+  "trim_end": "5.5",
+  "save_at": 120,
+  "stock": [
+    {"id": "旧料甲", "profile": "胡桃木 25 × 16", "length": "1034.5", "qty": 1, "kind": "remnant"},
+    {"id": "整条乙", "profile": "胡桃木 25 × 16", "length": 1800, "qty": 1},
+    {"id": "整条丙", "profile": "胡桃木 25 × 16", "length": 2400, "qty": 2},
+    {"id": "小料丁", "profile": "白蜡木 18 × 12", "length": 850, "qty": 1, "kind": "remnant"},
+    {"id": "整条戊", "profile": "白蜡木 18 × 12", "length": 1600, "qty": 1}
+  ],
+  "parts": [
+    {"id": "横框", "profile": "胡桃木 25 × 16", "length": "526.25", "qty": 2},
+    {"id": "竖框", "profile": "胡桃木 25 × 16", "length": "705.5", "qty": 2},
+    {"id": "标签架底座", "profile": "白蜡木 18 × 12", "length": "212", "qty": 3}
+  ]
+}

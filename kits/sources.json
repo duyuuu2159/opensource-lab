@@ -1,0 +1,80 @@
+{
+  "cachelift": {
+    "path": "opensource-lab/kits/cachelift",
+    "repo": "https://github.com/duyuuu2159/cachelift",
+    "base": "af1a5e4d24cbef8932933180ce846bf2ef1beaad",
+    "commit": "https://github.com/duyuuu2159/cachelift/commit/af1a5e4d24cbef8932933180ce846bf2ef1beaad"
+  },
+  "captionforge": {
+    "path": "opensource-lab/kits/captionforge",
+    "repo": "https://github.com/duyuuu2159/captionforge",
+    "base": "ed3afe1229204ed5e16e00b3505ec0b8cc55d959",
+    "commit": "https://github.com/duyuuu2159/captionforge/commit/ed3afe1229204ed5e16e00b3505ec0b8cc55d959"
+  },
+  "envledger": {
+    "path": "opensource-lab/kits/envledger",
+    "repo": "https://github.com/duyuuu2159/envledger",
+    "base": "2b528f72a4870babb88a82652d7f3ebb41522573",
+    "commit": "https://github.com/duyuuu2159/envledger/commit/2b528f72a4870babb88a82652d7f3ebb41522573"
+  },
+  "faircoil": {
+    "path": "opensource-lab/kits/faircoil",
+    "repo": "https://github.com/duyuuu2159/faircoil",
+    "base": "097c53e9278017c6c2ea819565ef458721db91e9",
+    "commit": "https://github.com/duyuuu2159/faircoil/commit/097c53e9278017c6c2ea819565ef458721db91e9"
+  },
+  "kerfwise": {
+    "path": "opensource-lab/kits/kerfwise",
+    "repo": "https://github.com/duyuuu2159/kerfwise",
+    "base": "70c243bf53d71648fa5aaab42dfe764e3163dfb1",
+    "commit": "https://github.com/duyuuu2159/kerfwise/commit/70c243bf53d71648fa5aaab42dfe764e3163dfb1"
+  },
+  "logweave": {
+    "path": "opensource-lab/kits/logweave",
+    "repo": "https://github.com/duyuuu2159/logweave",
+    "base": "0b40973cf89853bc07072d2a883bf52afd559bb7",
+    "commit": "https://github.com/duyuuu2159/logweave/commit/0b40973cf89853bc07072d2a883bf52afd559bb7"
+  },
+  "marginmap": {
+    "path": "opensource-lab/kits/marginmap",
+    "repo": "https://github.com/duyuuu2159/marginmap",
+    "base": "f35331c0279e24d3044eac0f924b5a1f05c3260d",
+    "commit": "https://github.com/duyuuu2159/marginmap/commit/f35331c0279e24d3044eac0f924b5a1f05c3260d"
+  },
+  "repometer": {
+    "path": "opensource-lab/kits/repometer",
+    "repo": "https://github.com/duyuuu2159/repometer",
+    "base": "27b57c78c66ae3305a1c96b4e80016daf064fe1d",
+    "commit": "https://github.com/duyuuu2159/repometer/commit/27b57c78c66ae3305a1c96b4e80016daf064fe1d"
+  },
+  "ridgeprint": {
+    "path": "opensource-lab/kits/ridgeprint",
+    "repo": "https://github.com/duyuuu2159/ridgeprint",
+    "base": "2ad21a02a5c27ef21a3c376ba6bd849b4846c27c",
+    "commit": "https://github.com/duyuuu2159/ridgeprint/commit/2ad21a02a5c27ef21a3c376ba6bd849b4846c27c"
+  },
+  "sheetstitch": {
+    "path": "opensource-lab/kits/sheetstitch",
+    "repo": "https://github.com/duyuuu2159/sheetstitch",
+    "base": "6cb425419b13079c07982b6801735ab7c716a810",
+    "commit": "https://github.com/duyuuu2159/sheetstitch/commit/6cb425419b13079c07982b6801735ab7c716a810"
+  },
+  "shoalpack": {
+    "path": "opensource-lab/kits/shoalpack",
+    "repo": "https://github.com/duyuuu2159/shoalpack",
+    "base": "ecadc97e888ff88084fa492bed22ee426c269847",
+    "commit": "https://github.com/duyuuu2159/shoalpack/commit/ecadc97e888ff88084fa492bed22ee426c269847"
+  },
+  "takeboard": {
+    "path": "opensource-lab/kits/takeboard",
+    "repo": "https://github.com/duyuuu2159/takeboard",
+    "base": "fe92a8dd4f9fd6c80e6246bfe80921355befe94b",
+    "commit": "https://github.com/duyuuu2159/takeboard/commit/fe92a8dd4f9fd6c80e6246bfe80921355befe94b"
+  },
+  "tileloom": {
+    "path": "opensource-lab/kits/tileloom",
+    "repo": "https://github.com/duyuuu2159/tileloom",
+    "base": "dd7c251811644264bcc26047617a7b53c0c940d0",
+    "commit": "https://github.com/duyuuu2159/tileloom/commit/dd7c251811644264bcc26047617a7b53c0c940d0"
+  }
+}

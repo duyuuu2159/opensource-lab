@@ -1,0 +1,8 @@
+{
+  "name": "Diagnostic / closing pass",
+  "unit": "in",
+  "kerf": "0.125",
+  "save_at": 2,
+  "stock": [{"id": "A", "profile": "Maple", "length": 20, "qty": 2}],
+  "parts": [{"id": "Rail", "profile": "Maple", "length": "19.95", "qty": 1}]
+}

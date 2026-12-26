@@ -16,7 +16,7 @@ from fieldloom.recipe import RecipeError, TEMPLATES, load_recipe, normalize_reci
 from fieldloom.__main__ import main
 
 PROJECT = Path(__file__).resolve().parents[1]
-TEST_TMP = Path("D:/OpenSourceLab/.artifacts/tmp/fieldloom-cli")
+TEST_TMP = Path(tempfile.gettempdir())
 
 
 def base(**updates):
